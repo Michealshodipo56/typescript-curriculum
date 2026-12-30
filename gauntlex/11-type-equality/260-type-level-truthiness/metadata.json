@@ -1,0 +1,15 @@
+{
+  "id": "C949",
+  "slug": "typescript-c949",
+  "title": "Type-Level Truthiness",
+  "module": "11-type-equality",
+  "order": 260,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/11-type-equality/260-type-level-truthiness/README.md",
+  "entrypoint": "sources/type-challenges/questions/00949-medium-anyof/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00949-medium-anyof/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C18142",
+  "slug": "typescript-c18142",
+  "title": "Every Element Matches",
+  "module": "11-type-equality",
+  "order": 259,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/11-type-equality/259-every-element-matches/README.md",
+  "entrypoint": "sources/type-challenges/questions/18142-medium-all/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/18142-medium-all/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}
