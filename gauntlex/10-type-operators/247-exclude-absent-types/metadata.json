@@ -1,0 +1,15 @@
+{
+  "id": "B11.3",
+  "slug": "typescript-b11-3",
+  "title": "Exclude Absent Types",
+  "module": "10-type-operators",
+  "order": 247,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/10-type-operators/247-exclude-absent-types/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage3/11_mapped_conditional.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage3/11_mapped_conditional.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

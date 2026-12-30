@@ -1,0 +1,15 @@
+{
+  "id": "G105",
+  "slug": "typescript-g105",
+  "title": "Countdown List",
+  "module": "04-loops-reductions",
+  "order": 95,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/095-countdown-list/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

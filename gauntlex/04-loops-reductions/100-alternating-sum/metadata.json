@@ -1,0 +1,15 @@
+{
+  "id": "G83",
+  "slug": "typescript-g83",
+  "title": "Alternating Sum",
+  "module": "04-loops-reductions",
+  "order": 100,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/100-alternating-sum/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

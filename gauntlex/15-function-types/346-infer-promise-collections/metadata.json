@@ -1,0 +1,15 @@
+{
+  "id": "C20",
+  "slug": "typescript-c20",
+  "title": "Infer Promise Collections",
+  "module": "15-function-types",
+  "order": 346,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/15-function-types/346-infer-promise-collections/README.md",
+  "entrypoint": "sources/type-challenges/questions/00020-medium-promise-all/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00020-medium-promise-all/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

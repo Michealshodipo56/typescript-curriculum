@@ -1,0 +1,15 @@
+{
+  "id": "G135",
+  "slug": "typescript-g135",
+  "title": "Choose Numbers",
+  "module": "06-function-contracts",
+  "order": 163,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/06-function-contracts/163-choose-numbers/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

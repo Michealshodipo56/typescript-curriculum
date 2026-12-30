@@ -1,0 +1,15 @@
+{
+  "id": "C9989",
+  "slug": "typescript-c9989",
+  "title": "Count Nested Items",
+  "module": "13-recursive-tuples",
+  "order": 315,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/13-recursive-tuples/315-count-nested-items/README.md",
+  "entrypoint": "sources/type-challenges/questions/09989-medium-tong-ji-shu-zu-zhong-de-yuan-su-ge-shu/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/09989-medium-tong-ji-shu-zu-zhong-de-yuan-su-ge-shu/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

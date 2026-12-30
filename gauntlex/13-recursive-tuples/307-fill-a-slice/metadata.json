@@ -1,0 +1,15 @@
+{
+  "id": "C4518",
+  "slug": "typescript-c4518",
+  "title": "Fill a Slice",
+  "module": "13-recursive-tuples",
+  "order": 307,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/13-recursive-tuples/307-fill-a-slice/README.md",
+  "entrypoint": "sources/type-challenges/questions/04518-medium-fill/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/04518-medium-fill/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

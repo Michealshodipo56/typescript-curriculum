@@ -1,0 +1,17 @@
+{
+  "id": "C2",
+  "slug": "typescript-c2",
+  "title": "Infer a Return Type",
+  "module": "10-type-operators",
+  "order": 250,
+  "difficulty": "medium",
+  "prerequisites": [
+    "B11.4"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/10-type-operators/250-infer-a-return-type/README.md",
+  "entrypoint": "sources/type-challenges/questions/00002-medium-return-type/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00002-medium-return-type/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

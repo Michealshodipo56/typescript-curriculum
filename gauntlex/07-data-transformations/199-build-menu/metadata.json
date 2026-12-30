@@ -1,0 +1,15 @@
+{
+  "id": "G162",
+  "slug": "typescript-g162",
+  "title": "Build Menu",
+  "module": "07-data-transformations",
+  "order": 199,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/199-build-menu/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

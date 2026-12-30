@@ -1,0 +1,17 @@
+{
+  "id": "E07",
+  "slug": "typescript-e07",
+  "title": "Swap a Generic Pair",
+  "module": "08-classes-generics",
+  "order": 209,
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "B7.1"
+  ],
+  "task_type": "typed-api",
+  "instruction_path": "gauntlex/08-classes-generics/209-swap-a-generic-pair/README.md",
+  "entrypoint": "sources/typescript-exercises/src/exercises/7/index.ts",
+  "existing_check_path": "sources/typescript-exercises/src/exercises/7/test.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "typescript-exercises/typescript-exercises"
+}

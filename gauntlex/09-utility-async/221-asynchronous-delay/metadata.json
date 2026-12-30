@@ -1,0 +1,15 @@
+{
+  "id": "B12.1",
+  "slug": "typescript-b12-1",
+  "title": "Asynchronous Delay",
+  "module": "09-utility-async",
+  "order": 221,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/09-utility-async/221-asynchronous-delay/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage3/12_async.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage3/12_async.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

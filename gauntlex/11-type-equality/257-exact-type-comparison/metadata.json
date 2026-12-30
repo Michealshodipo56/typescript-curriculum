@@ -1,0 +1,15 @@
+{
+  "id": "C19749",
+  "slug": "typescript-c19749",
+  "title": "Exact Type Comparison",
+  "module": "11-type-equality",
+  "order": 257,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/11-type-equality/257-exact-type-comparison/README.md",
+  "entrypoint": "sources/type-challenges/questions/19749-medium-isequal/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/19749-medium-isequal/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

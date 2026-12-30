@@ -1,0 +1,15 @@
+{
+  "id": "C2595",
+  "slug": "typescript-c2595",
+  "title": "Select Fields by Value",
+  "module": "12-object-transformations",
+  "order": 266,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/12-object-transformations/266-select-fields-by-value/README.md",
+  "entrypoint": "sources/type-challenges/questions/02595-medium-pickbytype/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/02595-medium-pickbytype/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

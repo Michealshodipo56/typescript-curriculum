@@ -1,0 +1,15 @@
+{
+  "id": "C2822",
+  "slug": "typescript-c2822",
+  "title": "Split Literal Text",
+  "module": "17-parsers",
+  "order": 364,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/17-parsers/364-split-literal-text/README.md",
+  "entrypoint": "sources/type-challenges/questions/02822-hard-split/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/02822-hard-split/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G36",
+  "slug": "typescript-g36",
+  "title": "Speed Estimate",
+  "module": "01-foundations",
+  "order": 20,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/020-speed-estimate/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

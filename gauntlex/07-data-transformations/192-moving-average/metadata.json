@@ -1,0 +1,15 @@
+{
+  "id": "G106",
+  "slug": "typescript-g106",
+  "title": "Moving Average",
+  "module": "07-data-transformations",
+  "order": 192,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/192-moving-average/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

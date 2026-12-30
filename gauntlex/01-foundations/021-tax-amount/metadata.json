@@ -1,0 +1,15 @@
+{
+  "id": "G37",
+  "slug": "typescript-g37",
+  "title": "Tax Amount",
+  "module": "01-foundations",
+  "order": 21,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/021-tax-amount/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

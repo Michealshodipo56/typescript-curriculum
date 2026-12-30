@@ -1,0 +1,15 @@
+{
+  "id": "E14",
+  "slug": "typescript-e14",
+  "title": "Type a Composable Utility Library",
+  "module": "15-function-types",
+  "order": 351,
+  "difficulty": "advanced",
+  "prerequisites": [],
+  "task_type": "typed-api",
+  "instruction_path": "gauntlex/15-function-types/351-type-a-composable-utility-library/README.md",
+  "entrypoint": "sources/typescript-exercises/src/exercises/14/index.ts",
+  "existing_check_path": "sources/typescript-exercises/src/exercises/14/test.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "typescript-exercises/typescript-exercises"
+}

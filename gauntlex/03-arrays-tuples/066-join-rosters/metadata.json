@@ -1,0 +1,15 @@
+{
+  "id": "G46",
+  "slug": "typescript-g46",
+  "title": "Join Rosters",
+  "module": "03-arrays-tuples",
+  "order": 66,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/066-join-rosters/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C533",
+  "slug": "typescript-c533",
+  "title": "Join Two Tuples",
+  "module": "10-type-operators",
+  "order": 234,
+  "difficulty": "easy",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/10-type-operators/234-join-two-tuples/README.md",
+  "entrypoint": "sources/type-challenges/questions/00533-easy-concat/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00533-easy-concat/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

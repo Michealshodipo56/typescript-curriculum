@@ -1,0 +1,17 @@
+{
+  "id": "C12",
+  "slug": "typescript-c12",
+  "title": "Fluent Configuration",
+  "module": "12-object-transformations",
+  "order": 281,
+  "difficulty": "medium",
+  "prerequisites": [
+    "C599"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/12-object-transformations/281-fluent-configuration/README.md",
+  "entrypoint": "sources/type-challenges/questions/00012-medium-chainable-options/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00012-medium-chainable-options/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

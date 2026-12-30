@@ -1,0 +1,15 @@
+{
+  "id": "C3188",
+  "slug": "typescript-c3188",
+  "title": "Build Nested Keys",
+  "module": "13-recursive-tuples",
+  "order": 312,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/13-recursive-tuples/312-build-nested-keys/README.md",
+  "entrypoint": "sources/type-challenges/questions/03188-medium-tuple-to-nested-object/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/03188-medium-tuple-to-nested-object/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

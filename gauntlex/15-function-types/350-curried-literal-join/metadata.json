@@ -1,0 +1,17 @@
+{
+  "id": "C847",
+  "slug": "typescript-c847",
+  "title": "Curried Literal Join",
+  "module": "15-function-types",
+  "order": 350,
+  "difficulty": "hard",
+  "prerequisites": [
+    "C5310"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/15-function-types/350-curried-literal-join/README.md",
+  "entrypoint": "sources/type-challenges/questions/00847-hard-string-join/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00847-hard-string-join/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "C462",
+  "slug": "typescript-c462",
+  "title": "Curry Argument Groups",
+  "module": "15-function-types",
+  "order": 349,
+  "difficulty": "extreme",
+  "prerequisites": [
+    "C17"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/15-function-types/349-curry-argument-groups/README.md",
+  "entrypoint": "sources/type-challenges/questions/00462-extreme-currying-2/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00462-extreme-currying-2/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

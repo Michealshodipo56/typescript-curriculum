@@ -1,0 +1,15 @@
+{
+  "id": "C9160",
+  "slug": "typescript-c9160",
+  "title": "Assign Object Properties",
+  "module": "12-object-transformations",
+  "order": 288,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/12-object-transformations/288-assign-object-properties/README.md",
+  "entrypoint": "sources/type-challenges/questions/09160-hard-assign/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/09160-hard-assign/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

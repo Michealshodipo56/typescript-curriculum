@@ -1,0 +1,15 @@
+{
+  "id": "C30430",
+  "slug": "typescript-c30430",
+  "title": "Plan Hanoi Moves",
+  "module": "21-recursive-algorithms",
+  "order": 421,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/21-recursive-algorithms/421-plan-hanoi-moves/README.md",
+  "entrypoint": "sources/type-challenges/questions/30430-medium-tower-of-hanoi/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/30430-medium-tower-of-hanoi/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

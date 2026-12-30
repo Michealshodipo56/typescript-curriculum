@@ -1,0 +1,15 @@
+{
+  "id": "G6",
+  "slug": "typescript-g6",
+  "title": "Meter Reading",
+  "module": "01-foundations",
+  "order": 6,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/006-meter-reading/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

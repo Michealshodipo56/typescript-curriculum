@@ -1,0 +1,15 @@
+{
+  "id": "C26401",
+  "slug": "typescript-c26401",
+  "title": "Interpret a JSON Schema",
+  "module": "16-deep-objects",
+  "order": 363,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/16-deep-objects/363-interpret-a-json-schema/README.md",
+  "entrypoint": "sources/type-challenges/questions/26401-medium-json-schema-to-typescript/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/26401-medium-json-schema-to-typescript/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

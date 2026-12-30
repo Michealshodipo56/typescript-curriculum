@@ -1,0 +1,15 @@
+{
+  "id": "C4499",
+  "slug": "typescript-c4499",
+  "title": "Chunk a Tuple",
+  "module": "13-recursive-tuples",
+  "order": 306,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/13-recursive-tuples/306-chunk-a-tuple/README.md",
+  "entrypoint": "sources/type-challenges/questions/04499-medium-chunk/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/04499-medium-chunk/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

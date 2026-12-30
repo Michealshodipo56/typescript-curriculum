@@ -1,0 +1,15 @@
+{
+  "id": "G167",
+  "slug": "typescript-g167",
+  "title": "Contact Card",
+  "module": "05-interfaces-objects",
+  "order": 115,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/115-contact-card/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

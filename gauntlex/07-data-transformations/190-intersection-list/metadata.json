@@ -1,0 +1,15 @@
+{
+  "id": "G113",
+  "slug": "typescript-g113",
+  "title": "Intersection List",
+  "module": "07-data-transformations",
+  "order": 190,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/190-intersection-list/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "B5.2",
+  "slug": "typescript-b5-2",
+  "title": "Describe a Product",
+  "module": "05-interfaces-objects",
+  "order": 116,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/05-interfaces-objects/116-describe-a-product/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage2/05_interfaces.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage2/05_interfaces.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

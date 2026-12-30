@@ -1,0 +1,15 @@
+{
+  "id": "C18",
+  "slug": "typescript-c18",
+  "title": "Tuple Size",
+  "module": "10-type-operators",
+  "order": 232,
+  "difficulty": "easy",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/10-type-operators/232-tuple-size/README.md",
+  "entrypoint": "sources/type-challenges/questions/00018-easy-tuple-length/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00018-easy-tuple-length/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

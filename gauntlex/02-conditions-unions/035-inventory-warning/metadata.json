@@ -1,0 +1,15 @@
+{
+  "id": "G10",
+  "slug": "typescript-g10",
+  "title": "Inventory Warning",
+  "module": "02-conditions-unions",
+  "order": 35,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/035-inventory-warning/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

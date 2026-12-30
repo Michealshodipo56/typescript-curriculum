@@ -1,0 +1,15 @@
+{
+  "id": "B3.4",
+  "slug": "typescript-b3-4",
+  "title": "Directional Step",
+  "module": "02-conditions-unions",
+  "order": 56,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/02-conditions-unions/056-directional-step/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage1/03_unions_narrowing.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage1/03_unions_narrowing.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

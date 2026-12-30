@@ -1,0 +1,15 @@
+{
+  "id": "G129",
+  "slug": "typescript-g129",
+  "title": "List Keys",
+  "module": "05-interfaces-objects",
+  "order": 129,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/129-list-keys/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

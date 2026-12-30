@@ -1,0 +1,15 @@
+{
+  "id": "B9.3",
+  "slug": "typescript-b9-3",
+  "title": "Role Permissions",
+  "module": "09-utility-async",
+  "order": 216,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/09-utility-async/216-role-permissions/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage3/09_utility_types.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage3/09_utility_types.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

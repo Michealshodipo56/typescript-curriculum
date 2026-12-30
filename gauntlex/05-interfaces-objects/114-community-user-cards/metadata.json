@@ -1,0 +1,15 @@
+{
+  "id": "E01",
+  "slug": "typescript-e01",
+  "title": "Community User Cards",
+  "module": "05-interfaces-objects",
+  "order": 114,
+  "difficulty": "foundation",
+  "prerequisites": [],
+  "task_type": "typed-api",
+  "instruction_path": "gauntlex/05-interfaces-objects/114-community-user-cards/README.md",
+  "entrypoint": "sources/typescript-exercises/src/exercises/1/index.ts",
+  "existing_check_path": "sources/typescript-exercises/src/exercises/1/test.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "typescript-exercises/typescript-exercises"
+}

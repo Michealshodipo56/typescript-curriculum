@@ -1,0 +1,15 @@
+{
+  "id": "G169",
+  "slug": "typescript-g169",
+  "title": "Normalized Tags",
+  "module": "07-data-transformations",
+  "order": 181,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/181-normalized-tags/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

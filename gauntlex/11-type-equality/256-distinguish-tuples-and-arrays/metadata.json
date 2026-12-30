@@ -1,0 +1,15 @@
+{
+  "id": "C4484",
+  "slug": "typescript-c4484",
+  "title": "Distinguish Tuples and Arrays",
+  "module": "11-type-equality",
+  "order": 256,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/11-type-equality/256-distinguish-tuples-and-arrays/README.md",
+  "entrypoint": "sources/type-challenges/questions/04484-medium-istuple/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/04484-medium-istuple/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

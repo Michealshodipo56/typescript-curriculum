@@ -1,0 +1,15 @@
+{
+  "id": "C6",
+  "slug": "typescript-c6",
+  "title": "Contextual Component State",
+  "module": "20-contextual-types",
+  "order": 413,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/20-contextual-types/413-contextual-component-state/README.md",
+  "entrypoint": "sources/type-challenges/questions/00006-hard-simple-vue/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00006-hard-simple-vue/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

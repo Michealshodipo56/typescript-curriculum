@@ -1,0 +1,15 @@
+{
+  "id": "G26",
+  "slug": "typescript-g26",
+  "title": "Weekly Earnings",
+  "module": "01-foundations",
+  "order": 13,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/013-weekly-earnings/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

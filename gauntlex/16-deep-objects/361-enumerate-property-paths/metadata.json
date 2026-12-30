@@ -1,0 +1,17 @@
+{
+  "id": "C7258",
+  "slug": "typescript-c7258",
+  "title": "Enumerate Property Paths",
+  "module": "16-deep-objects",
+  "order": 361,
+  "difficulty": "hard",
+  "prerequisites": [
+    "C15260"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/16-deep-objects/361-enumerate-property-paths/README.md",
+  "entrypoint": "sources/type-challenges/questions/07258-hard-object-key-paths/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/07258-hard-object-key-paths/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

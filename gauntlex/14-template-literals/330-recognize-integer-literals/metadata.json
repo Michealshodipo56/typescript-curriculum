@@ -1,0 +1,15 @@
+{
+  "id": "C10969",
+  "slug": "typescript-c10969",
+  "title": "Recognize Integer Literals",
+  "module": "14-template-literals",
+  "order": 330,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/14-template-literals/330-recognize-integer-literals/README.md",
+  "entrypoint": "sources/type-challenges/questions/10969-medium-integer/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/10969-medium-integer/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "C216",
+  "slug": "typescript-c216",
+  "title": "Slice a Tuple",
+  "module": "13-recursive-tuples",
+  "order": 309,
+  "difficulty": "extreme",
+  "prerequisites": [
+    "C34286"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/13-recursive-tuples/309-slice-a-tuple/README.md",
+  "entrypoint": "sources/type-challenges/questions/00216-extreme-slice/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00216-extreme-slice/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

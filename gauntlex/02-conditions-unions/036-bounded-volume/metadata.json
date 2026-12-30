@@ -1,0 +1,15 @@
+{
+  "id": "G17",
+  "slug": "typescript-g17",
+  "title": "Bounded Volume",
+  "module": "02-conditions-unions",
+  "order": 36,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/036-bounded-volume/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

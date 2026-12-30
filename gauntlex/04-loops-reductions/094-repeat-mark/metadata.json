@@ -1,0 +1,15 @@
+{
+  "id": "G104",
+  "slug": "typescript-g104",
+  "title": "Repeat Mark",
+  "module": "04-loops-reductions",
+  "order": 94,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/094-repeat-mark/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

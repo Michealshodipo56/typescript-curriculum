@@ -1,0 +1,15 @@
+{
+  "id": "G156",
+  "slug": "typescript-g156",
+  "title": "Sum By Category",
+  "module": "07-data-transformations",
+  "order": 185,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/185-sum-by-category/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

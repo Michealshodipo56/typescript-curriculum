@@ -1,0 +1,15 @@
+{
+  "id": "C741",
+  "slug": "typescript-c741",
+  "title": "Sort Numeric Tuples",
+  "module": "18-numeric-types",
+  "order": 396,
+  "difficulty": "extreme",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/18-numeric-types/396-sort-numeric-tuples/README.md",
+  "entrypoint": "sources/type-challenges/questions/00741-extreme-sort/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00741-extreme-sort/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

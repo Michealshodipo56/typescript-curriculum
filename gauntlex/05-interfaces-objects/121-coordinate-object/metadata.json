@@ -1,0 +1,15 @@
+{
+  "id": "G117",
+  "slug": "typescript-g117",
+  "title": "Coordinate Object",
+  "module": "05-interfaces-objects",
+  "order": 121,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/121-coordinate-object/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

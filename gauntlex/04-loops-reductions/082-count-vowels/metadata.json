@@ -1,0 +1,15 @@
+{
+  "id": "G41",
+  "slug": "typescript-g41",
+  "title": "Count Vowels",
+  "module": "04-loops-reductions",
+  "order": 82,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/082-count-vowels/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

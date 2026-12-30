@@ -1,0 +1,15 @@
+{
+  "id": "C4182",
+  "slug": "typescript-c4182",
+  "title": "Fibonacci at Compile Time",
+  "module": "18-numeric-types",
+  "order": 381,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/18-numeric-types/381-fibonacci-at-compile-time/README.md",
+  "entrypoint": "sources/type-challenges/questions/04182-medium-fibonacci-sequence/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/04182-medium-fibonacci-sequence/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

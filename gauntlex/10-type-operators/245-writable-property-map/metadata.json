@@ -1,0 +1,15 @@
+{
+  "id": "B11.2",
+  "slug": "typescript-b11-2",
+  "title": "Writable Property Map",
+  "module": "10-type-operators",
+  "order": 245,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/10-type-operators/245-writable-property-map/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage3/11_mapped_conditional.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage3/11_mapped_conditional.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

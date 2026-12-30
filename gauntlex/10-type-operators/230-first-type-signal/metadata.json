@@ -1,0 +1,15 @@
+{
+  "id": "C13",
+  "slug": "typescript-c13",
+  "title": "First Type Signal",
+  "module": "10-type-operators",
+  "order": 230,
+  "difficulty": "warm",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/10-type-operators/230-first-type-signal/README.md",
+  "entrypoint": "sources/type-challenges/questions/00013-warm-hello-world/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00013-warm-hello-world/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

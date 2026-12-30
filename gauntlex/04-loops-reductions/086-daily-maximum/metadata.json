@@ -1,0 +1,15 @@
+{
+  "id": "G65",
+  "slug": "typescript-g65",
+  "title": "Daily Maximum",
+  "module": "04-loops-reductions",
+  "order": 86,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/086-daily-maximum/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

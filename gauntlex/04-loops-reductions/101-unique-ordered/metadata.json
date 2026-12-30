@@ -1,0 +1,15 @@
+{
+  "id": "G85",
+  "slug": "typescript-g85",
+  "title": "Unique Ordered",
+  "module": "04-loops-reductions",
+  "order": 101,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/101-unique-ordered/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

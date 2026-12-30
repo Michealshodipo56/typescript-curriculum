@@ -1,0 +1,15 @@
+{
+  "id": "G166",
+  "slug": "typescript-g166",
+  "title": "Unzip Scores",
+  "module": "07-data-transformations",
+  "order": 189,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/189-unzip-scores/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

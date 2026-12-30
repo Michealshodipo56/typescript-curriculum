@@ -1,0 +1,15 @@
+{
+  "id": "G32",
+  "slug": "typescript-g32",
+  "title": "Deposit Balance",
+  "module": "01-foundations",
+  "order": 22,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/022-deposit-balance/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

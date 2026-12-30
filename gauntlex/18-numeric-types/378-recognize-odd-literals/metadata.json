@@ -1,0 +1,15 @@
+{
+  "id": "C30301",
+  "slug": "typescript-c30301",
+  "title": "Recognize Odd Literals",
+  "module": "18-numeric-types",
+  "order": 378,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/18-numeric-types/378-recognize-odd-literals/README.md",
+  "entrypoint": "sources/type-challenges/questions/30301-medium-isodd/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/30301-medium-isodd/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

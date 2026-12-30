@@ -1,0 +1,15 @@
+{
+  "id": "G109",
+  "slug": "typescript-g109",
+  "title": "Merge Tallies",
+  "module": "07-data-transformations",
+  "order": 195,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/195-merge-tallies/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

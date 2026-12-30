@@ -1,0 +1,15 @@
+{
+  "id": "G141",
+  "slug": "typescript-g141",
+  "title": "Combine Labels",
+  "module": "06-function-contracts",
+  "order": 176,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/06-function-contracts/176-combine-labels/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

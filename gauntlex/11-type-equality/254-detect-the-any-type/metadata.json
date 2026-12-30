@@ -1,0 +1,15 @@
+{
+  "id": "C223",
+  "slug": "typescript-c223",
+  "title": "Detect the Any Type",
+  "module": "11-type-equality",
+  "order": 254,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/11-type-equality/254-detect-the-any-type/README.md",
+  "entrypoint": "sources/type-challenges/questions/00223-hard-isany/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00223-hard-isany/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

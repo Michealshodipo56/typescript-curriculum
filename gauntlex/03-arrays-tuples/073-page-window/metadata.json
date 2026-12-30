@@ -1,0 +1,15 @@
+{
+  "id": "G70",
+  "slug": "typescript-g70",
+  "title": "Page Window",
+  "module": "03-arrays-tuples",
+  "order": 73,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/073-page-window/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

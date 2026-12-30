@@ -1,0 +1,15 @@
+{
+  "id": "C28143",
+  "slug": "typescript-c28143",
+  "title": "Optional Undefined Fields",
+  "module": "12-object-transformations",
+  "order": 289,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/12-object-transformations/289-optional-undefined-fields/README.md",
+  "entrypoint": "sources/type-challenges/questions/28143-hard-optionalundefined/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/28143-hard-optionalundefined/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

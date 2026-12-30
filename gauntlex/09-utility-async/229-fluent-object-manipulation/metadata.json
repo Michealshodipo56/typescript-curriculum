@@ -1,0 +1,15 @@
+{
+  "id": "E15",
+  "slug": "typescript-e15",
+  "title": "Fluent Object Manipulation",
+  "module": "09-utility-async",
+  "order": 229,
+  "difficulty": "advanced",
+  "prerequisites": [],
+  "task_type": "typed-api",
+  "instruction_path": "gauntlex/09-utility-async/229-fluent-object-manipulation/README.md",
+  "entrypoint": "sources/typescript-exercises/src/exercises/15/index.ts",
+  "existing_check_path": "sources/typescript-exercises/src/exercises/15/test.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "typescript-exercises/typescript-exercises"
+}

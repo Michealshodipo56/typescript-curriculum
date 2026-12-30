@@ -1,0 +1,15 @@
+{
+  "id": "G95",
+  "slug": "typescript-g95",
+  "title": "Group Average",
+  "module": "04-loops-reductions",
+  "order": 88,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/088-group-average/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C956",
+  "slug": "typescript-c956",
+  "title": "Select Nested Paths",
+  "module": "16-deep-objects",
+  "order": 362,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/16-deep-objects/362-select-nested-paths/README.md",
+  "entrypoint": "sources/type-challenges/questions/00956-hard-deeppick/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00956-hard-deeppick/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

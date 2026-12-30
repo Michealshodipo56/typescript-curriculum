@@ -1,0 +1,15 @@
+{
+  "id": "G94",
+  "slug": "typescript-g94",
+  "title": "Sum Positives",
+  "module": "04-loops-reductions",
+  "order": 89,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/089-sum-positives/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

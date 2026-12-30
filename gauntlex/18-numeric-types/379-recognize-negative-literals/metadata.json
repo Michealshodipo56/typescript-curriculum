@@ -1,0 +1,17 @@
+{
+  "id": "C25747",
+  "slug": "typescript-c25747",
+  "title": "Recognize Negative Literals",
+  "module": "18-numeric-types",
+  "order": 379,
+  "difficulty": "hard",
+  "prerequisites": [
+    "C1097"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/18-numeric-types/379-recognize-negative-literals/README.md",
+  "entrypoint": "sources/type-challenges/questions/25747-hard-isnegativenumber/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/25747-hard-isnegativenumber/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

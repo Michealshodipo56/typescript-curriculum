@@ -1,0 +1,15 @@
+{
+  "id": "C55",
+  "slug": "typescript-c55",
+  "title": "Intersect Union Members",
+  "module": "19-union-algebra",
+  "order": 402,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/19-union-algebra/402-intersect-union-members/README.md",
+  "entrypoint": "sources/type-challenges/questions/00055-hard-union-to-intersection/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00055-hard-union-to-intersection/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

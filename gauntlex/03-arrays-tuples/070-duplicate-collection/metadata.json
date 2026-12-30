@@ -1,0 +1,15 @@
+{
+  "id": "G53",
+  "slug": "typescript-g53",
+  "title": "Duplicate Collection",
+  "module": "03-arrays-tuples",
+  "order": 70,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/070-duplicate-collection/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

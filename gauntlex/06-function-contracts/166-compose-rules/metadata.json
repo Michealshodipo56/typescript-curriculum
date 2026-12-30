@@ -1,0 +1,15 @@
+{
+  "id": "G148",
+  "slug": "typescript-g148",
+  "title": "Compose Rules",
+  "module": "06-function-contracts",
+  "order": 166,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/06-function-contracts/166-compose-rules/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

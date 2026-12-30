@@ -1,0 +1,15 @@
+{
+  "id": "G154",
+  "slug": "typescript-g154",
+  "title": "Index Contacts",
+  "module": "05-interfaces-objects",
+  "order": 142,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/142-index-contacts/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

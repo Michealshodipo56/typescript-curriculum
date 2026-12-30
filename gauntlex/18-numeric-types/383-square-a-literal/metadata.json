@@ -1,0 +1,15 @@
+{
+  "id": "C27133",
+  "slug": "typescript-c27133",
+  "title": "Square a Literal",
+  "module": "18-numeric-types",
+  "order": 383,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/18-numeric-types/383-square-a-literal/README.md",
+  "entrypoint": "sources/type-challenges/questions/27133-medium-square/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/27133-medium-square/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

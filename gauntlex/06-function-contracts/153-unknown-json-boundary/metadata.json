@@ -1,0 +1,15 @@
+{
+  "id": "B10.1",
+  "slug": "typescript-b10-1",
+  "title": "Unknown JSON Boundary",
+  "module": "06-function-contracts",
+  "order": 153,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/06-function-contracts/153-unknown-json-boundary/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage3/10_type_guards.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage3/10_type_guards.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

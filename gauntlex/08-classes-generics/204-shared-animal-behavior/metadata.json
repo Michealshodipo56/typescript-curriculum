@@ -1,0 +1,15 @@
+{
+  "id": "B6.4",
+  "slug": "typescript-b6-4",
+  "title": "Shared Animal Behavior",
+  "module": "08-classes-generics",
+  "order": 204,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/08-classes-generics/204-shared-animal-behavior/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage2/06_classes.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage2/06_classes.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

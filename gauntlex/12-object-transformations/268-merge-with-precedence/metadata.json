@@ -1,0 +1,15 @@
+{
+  "id": "C599",
+  "slug": "typescript-c599",
+  "title": "Merge with Precedence",
+  "module": "12-object-transformations",
+  "order": 268,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/12-object-transformations/268-merge-with-precedence/README.md",
+  "entrypoint": "sources/type-challenges/questions/00599-medium-merge/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00599-medium-merge/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

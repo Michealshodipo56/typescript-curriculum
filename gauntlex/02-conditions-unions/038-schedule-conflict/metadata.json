@@ -1,0 +1,15 @@
+{
+  "id": "G21",
+  "slug": "typescript-g21",
+  "title": "Schedule Conflict",
+  "module": "02-conditions-unions",
+  "order": 38,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/038-schedule-conflict/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

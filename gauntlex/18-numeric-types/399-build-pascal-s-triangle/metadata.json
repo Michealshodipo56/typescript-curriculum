@@ -1,0 +1,15 @@
+{
+  "id": "C30958",
+  "slug": "typescript-c30958",
+  "title": "Build Pascal's Triangle",
+  "module": "18-numeric-types",
+  "order": 399,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/18-numeric-types/399-build-pascal-s-triangle/README.md",
+  "entrypoint": "sources/type-challenges/questions/30958-medium-pascals-triangle/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/30958-medium-pascals-triangle/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G2",
+  "slug": "typescript-g2",
+  "title": "Free Delivery",
+  "module": "02-conditions-unions",
+  "order": 27,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/027-free-delivery/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

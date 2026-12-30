@@ -1,0 +1,15 @@
+{
+  "id": "C189",
+  "slug": "typescript-c189",
+  "title": "Unwrap Nested Promises",
+  "module": "15-function-types",
+  "order": 345,
+  "difficulty": "easy",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/15-function-types/345-unwrap-nested-promises/README.md",
+  "entrypoint": "sources/type-challenges/questions/00189-easy-awaited/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00189-easy-awaited/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

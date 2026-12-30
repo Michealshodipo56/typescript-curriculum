@@ -1,0 +1,15 @@
+{
+  "id": "B8.2",
+  "slug": "typescript-b8-2",
+  "title": "Calculate Shape Area",
+  "module": "08-classes-generics",
+  "order": 211,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/08-classes-generics/211-calculate-shape-area/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage2/08_discriminated_unions.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage2/08_discriminated_unions.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

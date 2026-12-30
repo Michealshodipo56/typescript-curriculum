@@ -1,0 +1,17 @@
+{
+  "id": "C5",
+  "slug": "typescript-c5",
+  "title": "Find Readonly Keys",
+  "module": "12-object-transformations",
+  "order": 280,
+  "difficulty": "extreme",
+  "prerequisites": [
+    "C19749"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/12-object-transformations/280-find-readonly-keys/README.md",
+  "entrypoint": "sources/type-challenges/questions/00005-extreme-readonly-keys/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00005-extreme-readonly-keys/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

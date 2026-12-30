@@ -1,0 +1,15 @@
+{
+  "id": "G71",
+  "slug": "typescript-g71",
+  "title": "Two Readings",
+  "module": "03-arrays-tuples",
+  "order": 74,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/074-two-readings/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C30970",
+  "slug": "typescript-c30970",
+  "title": "Recognize Fixed String Literals",
+  "module": "22-compiler-scale",
+  "order": 426,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/22-compiler-scale/426-recognize-fixed-string-literals/README.md",
+  "entrypoint": "sources/type-challenges/questions/30970-medium-shitariteraru/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/30970-medium-shitariteraru/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

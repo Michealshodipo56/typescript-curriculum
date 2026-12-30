@@ -1,0 +1,15 @@
+{
+  "id": "C2949",
+  "slug": "typescript-c2949",
+  "title": "Rebuild from Entries",
+  "module": "12-object-transformations",
+  "order": 286,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/12-object-transformations/286-rebuild-from-entries/README.md",
+  "entrypoint": "sources/type-challenges/questions/02949-hard-objectfromentries/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/02949-hard-objectfromentries/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C1383",
+  "slug": "typescript-c1383",
+  "title": "Camelize Nested Keys",
+  "module": "16-deep-objects",
+  "order": 357,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/16-deep-objects/357-camelize-nested-keys/README.md",
+  "entrypoint": "sources/type-challenges/questions/01383-hard-camelize/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/01383-hard-camelize/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

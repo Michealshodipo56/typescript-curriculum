@@ -1,0 +1,17 @@
+{
+  "id": "C7561",
+  "slug": "typescript-c7561",
+  "title": "Subtract Type-Level Numbers",
+  "module": "18-numeric-types",
+  "order": 380,
+  "difficulty": "extreme",
+  "prerequisites": [
+    "C7544"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/18-numeric-types/380-subtract-type-level-numbers/README.md",
+  "entrypoint": "sources/type-challenges/questions/07561-extreme-subtract/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/07561-extreme-subtract/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

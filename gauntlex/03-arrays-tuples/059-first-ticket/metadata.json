@@ -1,0 +1,15 @@
+{
+  "id": "G44",
+  "slug": "typescript-g44",
+  "title": "First Ticket",
+  "module": "03-arrays-tuples",
+  "order": 59,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/059-first-ticket/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

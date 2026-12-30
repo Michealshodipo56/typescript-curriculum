@@ -1,0 +1,15 @@
+{
+  "id": "C16",
+  "slug": "typescript-c16",
+  "title": "Remove Final Item",
+  "module": "13-recursive-tuples",
+  "order": 291,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/13-recursive-tuples/291-remove-final-item/README.md",
+  "entrypoint": "sources/type-challenges/questions/00016-medium-pop/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00016-medium-pop/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

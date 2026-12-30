@@ -1,0 +1,17 @@
+{
+  "id": "C213",
+  "slug": "typescript-c213",
+  "title": "Contextual Component Props",
+  "module": "20-contextual-types",
+  "order": 414,
+  "difficulty": "hard",
+  "prerequisites": [
+    "C6"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/20-contextual-types/414-contextual-component-props/README.md",
+  "entrypoint": "sources/type-challenges/questions/00213-hard-vue-basic-props/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00213-hard-vue-basic-props/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

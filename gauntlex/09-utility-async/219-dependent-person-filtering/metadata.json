@@ -1,0 +1,17 @@
+{
+  "id": "E06",
+  "slug": "typescript-e06",
+  "title": "Dependent Person Filtering",
+  "module": "09-utility-async",
+  "order": 219,
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "E07"
+  ],
+  "task_type": "typed-api",
+  "instruction_path": "gauntlex/09-utility-async/219-dependent-person-filtering/README.md",
+  "entrypoint": "sources/typescript-exercises/src/exercises/6/index.ts",
+  "existing_check_path": "sources/typescript-exercises/src/exercises/6/test.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "typescript-exercises/typescript-exercises"
+}

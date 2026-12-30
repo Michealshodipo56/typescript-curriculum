@@ -1,0 +1,15 @@
+{
+  "id": "C5310",
+  "slug": "typescript-c5310",
+  "title": "Join Literal Text",
+  "module": "14-template-literals",
+  "order": 337,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/14-template-literals/337-join-literal-text/README.md",
+  "entrypoint": "sources/type-challenges/questions/05310-medium-join/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/05310-medium-join/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

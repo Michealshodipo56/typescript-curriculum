@@ -1,0 +1,15 @@
+{
+  "id": "B8.4",
+  "slug": "typescript-b8-4",
+  "title": "Typed Success or Error",
+  "module": "08-classes-generics",
+  "order": 213,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/08-classes-generics/213-typed-success-or-error/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage2/08_discriminated_unions.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage2/08_discriminated_unions.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

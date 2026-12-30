@@ -1,0 +1,15 @@
+{
+  "id": "G57",
+  "slug": "typescript-g57",
+  "title": "Array Size",
+  "module": "03-arrays-tuples",
+  "order": 77,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/077-array-size/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

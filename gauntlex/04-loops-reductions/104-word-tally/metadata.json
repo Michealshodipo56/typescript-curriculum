@@ -1,0 +1,15 @@
+{
+  "id": "G82",
+  "slug": "typescript-g82",
+  "title": "Word Tally",
+  "module": "04-loops-reductions",
+  "order": 104,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/104-word-tally/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

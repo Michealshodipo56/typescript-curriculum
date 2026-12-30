@@ -1,0 +1,15 @@
+{
+  "id": "C9898",
+  "slug": "typescript-c9898",
+  "title": "Find Single Occurrences",
+  "module": "13-recursive-tuples",
+  "order": 303,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/13-recursive-tuples/303-find-single-occurrences/README.md",
+  "entrypoint": "sources/type-challenges/questions/09898-medium-zhao-chu-mu-biao-shu-zu-zhong-zhi-chu-xian-guo-yi-ci-de-yuan-su/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/09898-medium-zhao-chu-mu-biao-shu-zu-zhong-zhi-chu-xian-guo-yi-ci-de-yuan-su/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

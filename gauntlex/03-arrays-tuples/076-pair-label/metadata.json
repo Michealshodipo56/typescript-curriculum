@@ -1,0 +1,15 @@
+{
+  "id": "G56",
+  "slug": "typescript-g56",
+  "title": "Pair Label",
+  "module": "03-arrays-tuples",
+  "order": 76,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/076-pair-label/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

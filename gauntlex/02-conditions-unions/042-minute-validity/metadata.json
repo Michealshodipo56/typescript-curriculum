@@ -1,0 +1,15 @@
+{
+  "id": "G20",
+  "slug": "typescript-g20",
+  "title": "Minute Validity",
+  "module": "02-conditions-unions",
+  "order": 42,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/042-minute-validity/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

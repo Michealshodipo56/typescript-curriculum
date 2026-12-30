@@ -1,0 +1,15 @@
+{
+  "id": "G38",
+  "slug": "typescript-g38",
+  "title": "Order Priority",
+  "module": "02-conditions-unions",
+  "order": 44,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/044-order-priority/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G108",
+  "slug": "typescript-g108",
+  "title": "Price Report",
+  "module": "07-data-transformations",
+  "order": 194,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/194-price-report/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

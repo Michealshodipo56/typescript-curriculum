@@ -1,0 +1,15 @@
+{
+  "id": "G98",
+  "slug": "typescript-g98",
+  "title": "Price Equality",
+  "module": "02-conditions-unions",
+  "order": 58,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/058-price-equality/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

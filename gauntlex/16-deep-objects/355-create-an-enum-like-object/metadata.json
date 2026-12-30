@@ -1,0 +1,15 @@
+{
+  "id": "C472",
+  "slug": "typescript-c472",
+  "title": "Create an Enum-Like Object",
+  "module": "16-deep-objects",
+  "order": 355,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/16-deep-objects/355-create-an-enum-like-object/README.md",
+  "entrypoint": "sources/type-challenges/questions/00472-hard-tuple-to-enum-object/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00472-hard-tuple-to-enum-object/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

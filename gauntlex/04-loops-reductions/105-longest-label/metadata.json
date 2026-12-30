@@ -1,0 +1,15 @@
+{
+  "id": "G84",
+  "slug": "typescript-g84",
+  "title": "Longest Label",
+  "module": "04-loops-reductions",
+  "order": 105,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/105-longest-label/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

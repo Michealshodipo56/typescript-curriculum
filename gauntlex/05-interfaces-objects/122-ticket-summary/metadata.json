@@ -1,0 +1,15 @@
+{
+  "id": "G118",
+  "slug": "typescript-g118",
+  "title": "Ticket Summary",
+  "module": "05-interfaces-objects",
+  "order": 122,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/122-ticket-summary/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

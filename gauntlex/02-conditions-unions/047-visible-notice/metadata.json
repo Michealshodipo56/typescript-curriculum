@@ -1,0 +1,15 @@
+{
+  "id": "G61",
+  "slug": "typescript-g61",
+  "title": "Visible Notice",
+  "module": "02-conditions-unions",
+  "order": 47,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/047-visible-notice/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "B3.2",
+  "slug": "typescript-b3-2",
+  "title": "Status Vocabulary",
+  "module": "02-conditions-unions",
+  "order": 54,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/02-conditions-unions/054-status-vocabulary/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage1/03_unions_narrowing.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage1/03_unions_narrowing.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

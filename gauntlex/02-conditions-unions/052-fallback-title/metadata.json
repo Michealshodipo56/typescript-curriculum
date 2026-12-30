@@ -1,0 +1,15 @@
+{
+  "id": "G5",
+  "slug": "typescript-g5",
+  "title": "Fallback Title",
+  "module": "02-conditions-unions",
+  "order": 52,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/052-fallback-title/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

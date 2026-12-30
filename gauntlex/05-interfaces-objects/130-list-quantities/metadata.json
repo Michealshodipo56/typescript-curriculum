@@ -1,0 +1,15 @@
+{
+  "id": "G131",
+  "slug": "typescript-g131",
+  "title": "List Quantities",
+  "module": "05-interfaces-objects",
+  "order": 130,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/130-list-quantities/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

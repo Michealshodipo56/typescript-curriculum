@@ -1,0 +1,15 @@
+{
+  "id": "C4260",
+  "slug": "typescript-c4260",
+  "title": "Generate Character Combinations",
+  "module": "19-union-algebra",
+  "order": 409,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/19-union-algebra/409-generate-character-combinations/README.md",
+  "entrypoint": "sources/type-challenges/questions/04260-medium-nomiwase/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/04260-medium-nomiwase/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

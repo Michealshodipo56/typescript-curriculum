@@ -1,0 +1,15 @@
+{
+  "id": "G1",
+  "slug": "typescript-g1",
+  "title": "Access Badge",
+  "module": "02-conditions-unions",
+  "order": 26,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/026-access-badge/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

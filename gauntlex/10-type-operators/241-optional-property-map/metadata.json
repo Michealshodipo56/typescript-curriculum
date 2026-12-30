@@ -1,0 +1,15 @@
+{
+  "id": "B9.4",
+  "slug": "typescript-b9-4",
+  "title": "Optional Property Map",
+  "module": "10-type-operators",
+  "order": 241,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/10-type-operators/241-optional-property-map/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage3/09_utility_types.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage3/09_utility_types.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

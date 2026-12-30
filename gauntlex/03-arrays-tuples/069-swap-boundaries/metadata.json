@@ -1,0 +1,15 @@
+{
+  "id": "G52",
+  "slug": "typescript-g52",
+  "title": "Swap Boundaries",
+  "module": "03-arrays-tuples",
+  "order": 69,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/069-swap-boundaries/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

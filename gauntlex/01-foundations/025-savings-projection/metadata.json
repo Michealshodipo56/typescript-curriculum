@@ -1,0 +1,15 @@
+{
+  "id": "G101",
+  "slug": "typescript-g101",
+  "title": "Savings Projection",
+  "module": "01-foundations",
+  "order": 25,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/025-savings-projection/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G90",
+  "slug": "typescript-g90",
+  "title": "Apply Rule",
+  "module": "06-function-contracts",
+  "order": 160,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/06-function-contracts/160-apply-rule/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

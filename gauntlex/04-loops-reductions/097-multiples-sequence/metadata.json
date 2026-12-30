@@ -1,0 +1,17 @@
+{
+  "id": "G40",
+  "slug": "typescript-g40",
+  "title": "Multiples Sequence",
+  "module": "04-loops-reductions",
+  "order": 97,
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "G86"
+  ],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/097-multiples-sequence/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "E03",
+  "slug": "typescript-e03",
+  "title": "Role-Aware Logging",
+  "module": "05-interfaces-objects",
+  "order": 146,
+  "difficulty": "foundation",
+  "prerequisites": [],
+  "task_type": "typed-api",
+  "instruction_path": "gauntlex/05-interfaces-objects/146-role-aware-logging/README.md",
+  "entrypoint": "sources/typescript-exercises/src/exercises/3/index.ts",
+  "existing_check_path": "sources/typescript-exercises/src/exercises/3/test.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "typescript-exercises/typescript-exercises"
+}

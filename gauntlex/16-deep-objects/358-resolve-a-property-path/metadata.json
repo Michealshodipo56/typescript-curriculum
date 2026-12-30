@@ -1,0 +1,15 @@
+{
+  "id": "C270",
+  "slug": "typescript-c270",
+  "title": "Resolve a Property Path",
+  "module": "16-deep-objects",
+  "order": 358,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/16-deep-objects/358-resolve-a-property-path/README.md",
+  "entrypoint": "sources/type-challenges/questions/00270-hard-typed-get/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00270-hard-typed-get/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

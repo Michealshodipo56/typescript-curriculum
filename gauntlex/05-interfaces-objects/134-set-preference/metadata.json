@@ -1,0 +1,15 @@
+{
+  "id": "G126",
+  "slug": "typescript-g126",
+  "title": "Set Preference",
+  "module": "05-interfaces-objects",
+  "order": 134,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/134-set-preference/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

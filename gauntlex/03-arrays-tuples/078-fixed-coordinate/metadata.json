@@ -1,0 +1,15 @@
+{
+  "id": "B4.1",
+  "slug": "typescript-b4-1",
+  "title": "Fixed Coordinate",
+  "module": "03-arrays-tuples",
+  "order": 78,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/03-arrays-tuples/078-fixed-coordinate/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage1/04_tuples_enums_const.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage1/04_tuples_enums_const.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

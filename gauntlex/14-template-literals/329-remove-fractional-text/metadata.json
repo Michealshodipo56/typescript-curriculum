@@ -1,0 +1,15 @@
+{
+  "id": "C5140",
+  "slug": "typescript-c5140",
+  "title": "Remove Fractional Text",
+  "module": "14-template-literals",
+  "order": 329,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/14-template-literals/329-remove-fractional-text/README.md",
+  "entrypoint": "sources/type-challenges/questions/05140-medium-trunc/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/05140-medium-trunc/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

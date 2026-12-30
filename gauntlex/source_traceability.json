@@ -1,0 +1,3418 @@
+[
+  {
+    "id": "B1.1",
+    "order": 1,
+    "task": "gauntlex/01-foundations/001-username-badge/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/01_basics.ts#L19",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B1.2",
+    "order": 2,
+    "task": "gauntlex/01-foundations/002-birth-year/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/01_basics.ts#L26",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B1.3",
+    "order": 3,
+    "task": "gauntlex/01-foundations/003-interests-list/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/01_basics.ts#L33",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B1.4",
+    "order": 4,
+    "task": "gauntlex/01-foundations/004-member-card/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/01_basics.ts#L40",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B1.5",
+    "order": 5,
+    "task": "gauntlex/01-foundations/005-greeting-function/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/01_basics.ts#L50",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "G6",
+    "order": 6,
+    "task": "gauntlex/01-foundations/006-meter-reading/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/006-getFullName",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G7",
+    "order": 7,
+    "task": "gauntlex/01-foundations/007-travel-minutes/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/007-getLengthOfWord",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G8",
+    "order": 8,
+    "task": "gauntlex/01-foundations/008-temperature-scale/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/008-getLengthOfTwoWords",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G9",
+    "order": 9,
+    "task": "gauntlex/01-foundations/009-study-progress/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/009-getLengthOfThreeWords",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G25",
+    "order": 10,
+    "task": "gauntlex/01-foundations/010-ticket-cost/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/025-average",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G28",
+    "order": 11,
+    "task": "gauntlex/01-foundations/011-storage-capacity/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/028-square",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G27",
+    "order": 12,
+    "task": "gauntlex/01-foundations/012-initial-budget/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/027-cube",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G26",
+    "order": 13,
+    "task": "gauntlex/01-foundations/013-weekly-earnings/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/026-computeAreaOfATriangle",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G29",
+    "order": 14,
+    "task": "gauntlex/01-foundations/014-shipping-volume/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/029-computeAreaOfARectangle",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G30",
+    "order": 15,
+    "task": "gauntlex/01-foundations/015-screen-density/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/030-computePerimeterOfARectangle",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G31",
+    "order": 16,
+    "task": "gauntlex/01-foundations/016-circle-travel/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/031-computePerimeterOfATriangle",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G33",
+    "order": 17,
+    "task": "gauntlex/01-foundations/017-rent-split/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/033-computePerimeterOfACircle",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G34",
+    "order": 18,
+    "task": "gauntlex/01-foundations/018-receipt-code/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/034-computeAreaOfACircle",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G35",
+    "order": 19,
+    "task": "gauntlex/01-foundations/019-file-extension/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/035-computePower",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G36",
+    "order": 20,
+    "task": "gauntlex/01-foundations/020-speed-estimate/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/036-computeSquareRoot",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G37",
+    "order": 21,
+    "task": "gauntlex/01-foundations/021-tax-amount/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/037-doubleSquareRootOf",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G32",
+    "order": 22,
+    "task": "gauntlex/01-foundations/022-deposit-balance/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/032-computeTripledAreaOfARectangle",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G23",
+    "order": 23,
+    "task": "gauntlex/01-foundations/023-recipe-scale/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/023-computeAverageLengthOfWords",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G93",
+    "order": 24,
+    "task": "gauntlex/01-foundations/024-reading-pace/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/093-calculateBillTotal",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G101",
+    "order": 25,
+    "task": "gauntlex/01-foundations/025-savings-projection/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/101-computeCompoundInterest",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G1",
+    "order": 26,
+    "task": "gauntlex/02-conditions-unions/026-access-badge/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/001-isOldEnoughToDrink",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G2",
+    "order": 27,
+    "task": "gauntlex/02-conditions-unions/027-free-delivery/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/002-isOldEnoughToDrive",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G3",
+    "order": 28,
+    "task": "gauntlex/02-conditions-unions/028-temperature-alert/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/003-isOldEnoughToVote",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G11",
+    "order": 29,
+    "task": "gauntlex/02-conditions-unions/029-login-choice/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/011-isGreaterThanTen",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G12",
+    "order": 30,
+    "task": "gauntlex/02-conditions-unions/030-battery-label/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/012-isLessThanThirty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G13",
+    "order": 31,
+    "task": "gauntlex/02-conditions-unions/031-reading-level/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/013-equalsTen",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G14",
+    "order": 32,
+    "task": "gauntlex/02-conditions-unions/032-parcel-category/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/014-isLessThan",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G15",
+    "order": 33,
+    "task": "gauntlex/02-conditions-unions/033-even-seat/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/015-isGreaterThan",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G16",
+    "order": 34,
+    "task": "gauntlex/02-conditions-unions/034-leap-free-cycle/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/016-isEqualTo",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G10",
+    "order": 35,
+    "task": "gauntlex/02-conditions-unions/035-inventory-warning/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/010-isSameLength",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G17",
+    "order": 36,
+    "task": "gauntlex/02-conditions-unions/036-bounded-volume/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/017-isEven",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G18",
+    "order": 37,
+    "task": "gauntlex/02-conditions-unions/037-overtime-hours/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/018-isOdd",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G21",
+    "order": 38,
+    "task": "gauntlex/02-conditions-unions/038-schedule-conflict/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/021-isOddLength",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G22",
+    "order": 39,
+    "task": "gauntlex/02-conditions-unions/039-seat-reservation/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/022-isEvenLength",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G4",
+    "order": 40,
+    "task": "gauntlex/02-conditions-unions/040-budget-warning/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/004-isOldEnoughToDrinkAndDrive",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G19",
+    "order": 41,
+    "task": "gauntlex/02-conditions-unions/041-passcode-match/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/019-areBothOdd",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G20",
+    "order": 42,
+    "task": "gauntlex/02-conditions-unions/042-minute-validity/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/020-isEitherEven",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G24",
+    "order": 43,
+    "task": "gauntlex/02-conditions-unions/043-safe-division/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/024-isEvenAndGreaterThanTen",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G38",
+    "order": 44,
+    "task": "gauntlex/02-conditions-unions/044-order-priority/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/038-isEitherEvenOrAreBoth7",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G39",
+    "order": 45,
+    "task": "gauntlex/02-conditions-unions/045-connection-icon/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/039-isEitherEvenAndLessThan9",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G58",
+    "order": 46,
+    "task": "gauntlex/02-conditions-unions/046-delivery-zone/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/058-or",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G61",
+    "order": 47,
+    "task": "gauntlex/02-conditions-unions/047-visible-notice/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/061-areValidCredentials",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G63",
+    "order": 48,
+    "task": "gauntlex/02-conditions-unions/048-time-window/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/063-findMinLengthOfThreeWords",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G64",
+    "order": 49,
+    "task": "gauntlex/02-conditions-unions/049-coupon-check/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/064-findMaxLengthOfThreeWords",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G66",
+    "order": 50,
+    "task": "gauntlex/02-conditions-unions/050-discount-band/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/066-getLongestOfThreeWords",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G67",
+    "order": 51,
+    "task": "gauntlex/02-conditions-unions/051-comparison-result/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/067-findShortestOfThreeWords",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G5",
+    "order": 52,
+    "task": "gauntlex/02-conditions-unions/052-fallback-title/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/005-checkAge",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "B3.1",
+    "order": 53,
+    "task": "gauntlex/02-conditions-unions/053-flexible-identifier/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/03_unions_narrowing.ts#L18",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B3.2",
+    "order": 54,
+    "task": "gauntlex/02-conditions-unions/054-status-vocabulary/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/03_unions_narrowing.ts#L25",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B3.3",
+    "order": 55,
+    "task": "gauntlex/02-conditions-unions/055-normalize-an-identifier/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/03_unions_narrowing.ts#L35",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B3.4",
+    "order": 56,
+    "task": "gauntlex/02-conditions-unions/056-directional-step/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/03_unions_narrowing.ts#L48",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "G97",
+    "order": 57,
+    "task": "gauntlex/02-conditions-unions/057-weekend-gate/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/097-convertScoreToGrade",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G98",
+    "order": 58,
+    "task": "gauntlex/02-conditions-unions/058-price-equality/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/098-convertScoreToGradeWithPlus",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G44",
+    "order": 59,
+    "task": "gauntlex/03-arrays-tuples/059-first-ticket/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/044-getFirstElement",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G45",
+    "order": 60,
+    "task": "gauntlex/03-arrays-tuples/060-last-ticket/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/045-getLastElement",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G43",
+    "order": 61,
+    "task": "gauntlex/03-arrays-tuples/061-middle-window/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/043-getNthElement",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G48",
+    "order": 62,
+    "task": "gauntlex/03-arrays-tuples/062-add-queue-item/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/048-joinArrays",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G68",
+    "order": 63,
+    "task": "gauntlex/03-arrays-tuples/063-priority-queue-item/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/068-joinThreeArrays",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G49",
+    "order": 64,
+    "task": "gauntlex/03-arrays-tuples/064-discard-first/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/049-getElementsAfter",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G50",
+    "order": 65,
+    "task": "gauntlex/03-arrays-tuples/065-discard-last/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/050-getElementsUpTo",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G46",
+    "order": 66,
+    "task": "gauntlex/03-arrays-tuples/066-join-rosters/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/046-addToFront",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G47",
+    "order": 67,
+    "task": "gauntlex/03-arrays-tuples/067-read-safe-index/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/047-addToBack",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G51",
+    "order": 68,
+    "task": "gauntlex/03-arrays-tuples/068-replace-at-position/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/051-removeFromFront",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G52",
+    "order": 69,
+    "task": "gauntlex/03-arrays-tuples/069-swap-boundaries/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/052-removeFromBack",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G53",
+    "order": 70,
+    "task": "gauntlex/03-arrays-tuples/070-duplicate-collection/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/053-removeFromFrontOfNew",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G54",
+    "order": 71,
+    "task": "gauntlex/03-arrays-tuples/071-reverse-timeline/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/054-removeFromBackOfNew",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G69",
+    "order": 72,
+    "task": "gauntlex/03-arrays-tuples/072-recent-items/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/069-addToFrontOfNew",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G70",
+    "order": 73,
+    "task": "gauntlex/03-arrays-tuples/073-page-window/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/070-addToBackOfNew",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G71",
+    "order": 74,
+    "task": "gauntlex/03-arrays-tuples/074-two-readings/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/071-getAllElementsButNth",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G73",
+    "order": 75,
+    "task": "gauntlex/03-arrays-tuples/075-coordinate-shift/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/073-removeElement",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G56",
+    "order": 76,
+    "task": "gauntlex/03-arrays-tuples/076-pair-label/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/056-getAllLetters",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G57",
+    "order": 77,
+    "task": "gauntlex/03-arrays-tuples/077-array-size/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/057-getAllWords",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "B4.1",
+    "order": 78,
+    "task": "gauntlex/03-arrays-tuples/078-fixed-coordinate/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/04_tuples_enums_const.ts#L20",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B4.2",
+    "order": 79,
+    "task": "gauntlex/03-arrays-tuples/079-distance-between-points/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/04_tuples_enums_const.ts#L30",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B4.3",
+    "order": 80,
+    "task": "gauntlex/03-arrays-tuples/080-immutable-price-list/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/04_tuples_enums_const.ts#L38",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B4.5",
+    "order": 81,
+    "task": "gauntlex/03-arrays-tuples/081-logging-threshold/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/04_tuples_enums_const.ts#L63",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "G41",
+    "order": 82,
+    "task": "gauntlex/04-loops-reductions/082-count-vowels/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/041-getStringLength",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G55",
+    "order": 83,
+    "task": "gauntlex/04-loops-reductions/083-count-digits/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/055-countCharacter",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G60",
+    "order": 84,
+    "task": "gauntlex/04-loops-reductions/084-space-census/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/060-convertDoubleSpaceToSingle",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G62",
+    "order": 85,
+    "task": "gauntlex/04-loops-reductions/085-running-sum/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/062-getIndexOf",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G65",
+    "order": 86,
+    "task": "gauntlex/04-loops-reductions/086-daily-maximum/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/065-repeatString",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G96",
+    "order": 87,
+    "task": "gauntlex/04-loops-reductions/087-daily-minimum/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/096-computeSummationToN",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G95",
+    "order": 88,
+    "task": "gauntlex/04-loops-reductions/088-group-average/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/095-computeSumBetween",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G94",
+    "order": 89,
+    "task": "gauntlex/04-loops-reductions/089-sum-positives/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/094-multiplyBetween",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G99",
+    "order": 90,
+    "task": "gauntlex/04-loops-reductions/090-find-match/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/099-computeFactorialOfN",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G100",
+    "order": 91,
+    "task": "gauntlex/04-loops-reductions/091-last-match/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/100-sumDigits",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G102",
+    "order": 92,
+    "task": "gauntlex/04-loops-reductions/092-count-match/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/102-modulo",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G103",
+    "order": 93,
+    "task": "gauntlex/04-loops-reductions/093-mirror-label/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/103-multiply",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G104",
+    "order": 94,
+    "task": "gauntlex/04-loops-reductions/094-repeat-mark/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/104-isOddWithoutModulo",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G105",
+    "order": 95,
+    "task": "gauntlex/04-loops-reductions/095-countdown-list/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/105-isEvenWithoutModulo",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G86",
+    "order": 96,
+    "task": "gauntlex/04-loops-reductions/096-even-sequence/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/086-computeSumOfAllElements",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G40",
+    "order": 97,
+    "task": "gauntlex/04-loops-reductions/097-multiples-sequence/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/040-computeAverageOfNumbers",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G79",
+    "order": 98,
+    "task": "gauntlex/04-loops-reductions/098-factor-product/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/079-computeProductOfAllElements",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G92",
+    "order": 99,
+    "task": "gauntlex/04-loops-reductions/099-digit-total/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/092-averageIntegers",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G83",
+    "order": 100,
+    "task": "gauntlex/04-loops-reductions/100-alternating-sum/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/083-findSmallestElement",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G85",
+    "order": 101,
+    "task": "gauntlex/04-loops-reductions/101-unique-ordered/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/085-getLargestElement",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G76",
+    "order": 102,
+    "task": "gauntlex/04-loops-reductions/102-prefix-totals/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/076-getLengthOfLongestElement",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G81",
+    "order": 103,
+    "task": "gauntlex/04-loops-reductions/103-adjacent-differences/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/081-getLengthOfShortestElement",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G82",
+    "order": 104,
+    "task": "gauntlex/04-loops-reductions/104-word-tally/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/082-getLongestElement",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G84",
+    "order": 105,
+    "task": "gauntlex/04-loops-reductions/105-longest-label/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/084-findShortestElement",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G77",
+    "order": 106,
+    "task": "gauntlex/04-loops-reductions/106-shortest-label/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/077-squareElements",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G72",
+    "order": 107,
+    "task": "gauntlex/04-loops-reductions/107-remove-mark/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/072-keep",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G74",
+    "order": 108,
+    "task": "gauntlex/04-loops-reductions/108-collapse-spaces/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/074-filterOddLengthWords",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G75",
+    "order": 109,
+    "task": "gauntlex/04-loops-reductions/109-case-census/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/075-filterEvenLengthWords",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G78",
+    "order": 110,
+    "task": "gauntlex/04-loops-reductions/110-check-increasing/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/078-filterOddElements",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G80",
+    "order": 111,
+    "task": "gauntlex/04-loops-reductions/111-longest-run/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/080-filterEvenElements",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G87",
+    "order": 112,
+    "task": "gauntlex/04-loops-reductions/112-chunk-labels/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/087-joinArraysOfArrays",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "B5.1",
+    "order": 113,
+    "task": "gauntlex/05-interfaces-objects/113-product-contract/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/05_interfaces.ts#L18",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "E01",
+    "order": 114,
+    "task": "gauntlex/05-interfaces-objects/114-community-user-cards/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/1/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "G167",
+    "order": 115,
+    "task": "gauntlex/05-interfaces-objects/115-contact-card/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/167-buildUserProfileWithInterface",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "B5.2",
+    "order": 116,
+    "task": "gauntlex/05-interfaces-objects/116-describe-a-product/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/05_interfaces.ts#L32",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "G168",
+    "order": 117,
+    "task": "gauntlex/05-interfaces-objects/117-item-cost/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/168-getDisplayNameFromOptionalProfile",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "B5.3",
+    "order": 118,
+    "task": "gauntlex/05-interfaces-objects/118-discounted-product/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/05_interfaces.ts#L42",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B5.4",
+    "order": 119,
+    "task": "gauntlex/05-interfaces-objects/119-dictionary-lookup/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/05_interfaces.ts#L57",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "G116",
+    "order": 120,
+    "task": "gauntlex/05-interfaces-objects/120-optional-display/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/116-getProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G117",
+    "order": 121,
+    "task": "gauntlex/05-interfaces-objects/121-coordinate-object/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/117-addProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G118",
+    "order": 122,
+    "task": "gauntlex/05-interfaces-objects/122-ticket-summary/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/118-removeProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G119",
+    "order": 123,
+    "task": "gauntlex/05-interfaces-objects/123-copy-profile/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/119-addFullNameProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G120",
+    "order": 124,
+    "task": "gauntlex/05-interfaces-objects/124-activate-profile/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/120-addObjectProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G124",
+    "order": 125,
+    "task": "gauntlex/05-interfaces-objects/125-rename-profile/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/124-addArrayProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G121",
+    "order": 126,
+    "task": "gauntlex/05-interfaces-objects/126-lookup-code/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/121-isPersonOldEnoughToDrive",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G122",
+    "order": 127,
+    "task": "gauntlex/05-interfaces-objects/127-has-code/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/122-isPersonOldEnoughToVote",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G123",
+    "order": 128,
+    "task": "gauntlex/05-interfaces-objects/128-record-size/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/123-isPersonOldEnoughToDrink",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G129",
+    "order": 129,
+    "task": "gauntlex/05-interfaces-objects/129-list-keys/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/129-countNumberOfKeys",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G131",
+    "order": 130,
+    "task": "gauntlex/05-interfaces-objects/130-list-quantities/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/131-removeArrayValues",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G132",
+    "order": 131,
+    "task": "gauntlex/05-interfaces-objects/131-total-inventory/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/132-removeNumberValues",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G133",
+    "order": 132,
+    "task": "gauntlex/05-interfaces-objects/132-merge-preferences/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/133-removeStringValues",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G125",
+    "order": 133,
+    "task": "gauntlex/05-interfaces-objects/133-remove-preference/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/125-removeNumbersLargerThan",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G126",
+    "order": 134,
+    "task": "gauntlex/05-interfaces-objects/134-set-preference/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/126-removeNumbersLessThan",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G127",
+    "order": 135,
+    "task": "gauntlex/05-interfaces-objects/135-count-active/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/127-removeStringValuesLongerThan",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G128",
+    "order": 136,
+    "task": "gauntlex/05-interfaces-objects/136-find-contact/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/128-removeEvenValues",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G130",
+    "order": 137,
+    "task": "gauntlex/05-interfaces-objects/137-names-only/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/130-removeOddValues",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G59",
+    "order": 138,
+    "task": "gauntlex/05-interfaces-objects/138-open-orders/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/059-extend",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G157",
+    "order": 139,
+    "task": "gauntlex/05-interfaces-objects/139-receipt-lines/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/157-ObjectToArray-A",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G158",
+    "order": 140,
+    "task": "gauntlex/05-interfaces-objects/140-total-basket/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/158-ObjectToArray-B",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G159",
+    "order": 141,
+    "task": "gauntlex/05-interfaces-objects/141-category-counts/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/159-ObjectToArray-C",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G154",
+    "order": 142,
+    "task": "gauntlex/05-interfaces-objects/142-index-contacts/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/154-ArrayToObject-A",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G155",
+    "order": 143,
+    "task": "gauntlex/05-interfaces-objects/143-update-price/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/155-ArrayToObject-B",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G160",
+    "order": 144,
+    "task": "gauntlex/05-interfaces-objects/144-coordinate-compare/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/160-GreetCustomers",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "E02",
+    "order": 145,
+    "task": "gauntlex/05-interfaces-objects/145-model-two-kinds-of-people/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/2/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "E03",
+    "order": 146,
+    "task": "gauntlex/05-interfaces-objects/146-role-aware-logging/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/3/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B2.1",
+    "order": 147,
+    "task": "gauntlex/06-function-contracts/147-shared-arithmetic-contract/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/02_functions.ts#L18",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B2.2",
+    "order": 148,
+    "task": "gauntlex/06-function-contracts/148-optional-url-and-defaults/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/02_functions.ts#L31",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B2.3",
+    "order": 149,
+    "task": "gauntlex/06-function-contracts/149-total-any-count/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/02_functions.ts#L45",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B2.4",
+    "order": 150,
+    "task": "gauntlex/06-function-contracts/150-character-visitor/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/02_functions.ts#L53",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "G42",
+    "order": 151,
+    "task": "gauntlex/06-function-contracts/151-optional-name/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/042-printUserBadgeVoid",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "B2.5",
+    "order": 152,
+    "task": "gauntlex/06-function-contracts/152-unreachable-return/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/02_functions.ts#L64",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B10.1",
+    "order": 153,
+    "task": "gauntlex/06-function-contracts/153-unknown-json-boundary/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/10_type_guards.ts#L22",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B10.4",
+    "order": 154,
+    "task": "gauntlex/06-function-contracts/154-describe-a-union-value/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/10_type_guards.ts#L64",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B10.2",
+    "order": 155,
+    "task": "gauntlex/06-function-contracts/155-fish-type-predicate/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/10_type_guards.ts#L36",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "E04",
+    "order": 156,
+    "task": "gauntlex/06-function-contracts/156-reusable-user-guards/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/4/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B10.3",
+    "order": 157,
+    "task": "gauntlex/06-function-contracts/157-number-assertion/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/10_type_guards.ts#L51",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "G88",
+    "order": 158,
+    "task": "gauntlex/06-function-contracts/158-default-format/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/088-findShortestWordAmongMixedElements",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G89",
+    "order": 159,
+    "task": "gauntlex/06-function-contracts/159-flexible-total/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/089-findSmallestnumberAmongMixedElements",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G90",
+    "order": 160,
+    "task": "gauntlex/06-function-contracts/160-apply-rule/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/090-getLongestWordOfMixedElements",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G91",
+    "order": 161,
+    "task": "gauntlex/06-function-contracts/161-check-rule/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/091-getLargestNumberAmongMixedElements",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G134",
+    "order": 162,
+    "task": "gauntlex/06-function-contracts/162-transform-names/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/134-getFirstElementOfProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G135",
+    "order": 163,
+    "task": "gauntlex/06-function-contracts/163-choose-numbers/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/135-getNthElementOfProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G136",
+    "order": 164,
+    "task": "gauntlex/06-function-contracts/164-notify-each/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/136-getLastElementOfProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G149",
+    "order": 165,
+    "task": "gauntlex/06-function-contracts/165-apply-twice/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/149-getElementOfArrayProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G148",
+    "order": 166,
+    "task": "gauntlex/06-function-contracts/166-compose-rules/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/148-getAllButLastElementOfProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G137",
+    "order": 167,
+    "task": "gauntlex/06-function-contracts/167-create-prefixer/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/137-getElementsThatEqual10AtProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G138",
+    "order": 168,
+    "task": "gauntlex/06-function-contracts/168-create-counter/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/138-getElementsLessThanOneHundredAtProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G139",
+    "order": 169,
+    "task": "gauntlex/06-function-contracts/169-unknown-string/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/139-getElementsGreaterThanTenAtProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G140",
+    "order": 170,
+    "task": "gauntlex/06-function-contracts/170-unknown-number/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/140-getOddLengthWordsAtProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G142",
+    "order": 171,
+    "task": "gauntlex/06-function-contracts/171-unknown-boolean/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/142-getEvenLengthWordsAtProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G143",
+    "order": 172,
+    "task": "gauntlex/06-function-contracts/172-text-guard/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/143-getOddElementsAtProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G144",
+    "order": 173,
+    "task": "gauntlex/06-function-contracts/173-array-guard/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/144-getEvenElementsAtProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G145",
+    "order": 174,
+    "task": "gauntlex/06-function-contracts/174-require-text/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/145-getSquaredElementsAtProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G152",
+    "order": 175,
+    "task": "gauntlex/06-function-contracts/175-read-json-number/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/152-getSumOfAllElementsAtProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G141",
+    "order": 176,
+    "task": "gauntlex/06-function-contracts/176-combine-labels/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/141-getAverageOfElementsAtProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G150",
+    "order": 177,
+    "task": "gauntlex/06-function-contracts/177-first-satisfying/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/150-getProductOfAllElementsAtProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G146",
+    "order": 178,
+    "task": "gauntlex/06-function-contracts/178-all-satisfy/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/146-getSmallestElementAtProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G147",
+    "order": 179,
+    "task": "gauntlex/06-function-contracts/179-any-satisfy/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/147-getLargestElementAtProperty",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G151",
+    "order": 180,
+    "task": "gauntlex/06-function-contracts/180-always-fail/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/151-Select",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G169",
+    "order": 181,
+    "task": "gauntlex/07-data-transformations/181-normalized-tags/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/169-renameBookMutableVsImmutable",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G170",
+    "order": 182,
+    "task": "gauntlex/07-data-transformations/182-sorted-scores/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/170-comparePassByValueAndReference",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G153",
+    "order": 183,
+    "task": "gauntlex/07-data-transformations/183-top-scores/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/153-countAllCharacters",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G112",
+    "order": 184,
+    "task": "gauntlex/07-data-transformations/184-group-by-initial/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/112-isogram",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G156",
+    "order": 185,
+    "task": "gauntlex/07-data-transformations/185-sum-by-category/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/156-ArrayToObject-C",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G163",
+    "order": 186,
+    "task": "gauntlex/07-data-transformations/186-partition-scores/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/163-FashionInventory-A",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G165",
+    "order": 187,
+    "task": "gauntlex/07-data-transformations/187-flatten-one-level/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/165-FashionInventory-C",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G164",
+    "order": 188,
+    "task": "gauntlex/07-data-transformations/188-zip-labels/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/164-FashionInventory-B",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G166",
+    "order": 189,
+    "task": "gauntlex/07-data-transformations/189-unzip-scores/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/166-FashionInventory-D",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G113",
+    "order": 190,
+    "task": "gauntlex/07-data-transformations/190-intersection-list/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/113-getMatrixValue",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G114",
+    "order": 191,
+    "task": "gauntlex/07-data-transformations/191-difference-list/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/114-transposeMatrix",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G106",
+    "order": 192,
+    "task": "gauntlex/07-data-transformations/192-moving-average/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/106-flipPairs",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G107",
+    "order": 193,
+    "task": "gauntlex/07-data-transformations/193-best-order/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/107-flipEveryNChars",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G108",
+    "order": 194,
+    "task": "gauntlex/07-data-transformations/194-price-report/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/108-detectOutlierValue",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G109",
+    "order": 195,
+    "task": "gauntlex/07-data-transformations/195-merge-tallies/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/109-findPairForSum",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G110",
+    "order": 196,
+    "task": "gauntlex/07-data-transformations/196-rank-results/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/110-isRotated",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G111",
+    "order": 197,
+    "task": "gauntlex/07-data-transformations/197-parse-rows/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/111-search",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G115",
+    "order": 198,
+    "task": "gauntlex/07-data-transformations/198-inventory-delta/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/115-binarySearchSortedArray",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "G162",
+    "order": 199,
+    "task": "gauntlex/07-data-transformations/199-build-menu/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/162-longestPalindrome",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "B6.1",
+    "order": 200,
+    "task": "gauntlex/08-classes-generics/200-encapsulated-counter/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/06_classes.ts#L18",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B6.2",
+    "order": 201,
+    "task": "gauntlex/08-classes-generics/201-rectangle-class/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/06_classes.ts#L31",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B6.3",
+    "order": 202,
+    "task": "gauntlex/08-classes-generics/202-circle-contract/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/06_classes.ts#L47",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "G161",
+    "order": 203,
+    "task": "gauntlex/08-classes-generics/203-typed-cache/README.md",
+    "source": "Gauntlex original",
+    "original_source_slot": "https://github.com/4GeeksAcademy/master-typescript-programming-exercises/tree/d3999bbabc804e253a6d190530cb198743d3b69f/exercises/161-phoneNumber",
+    "adaptation": "original replacement"
+  },
+  {
+    "id": "B6.4",
+    "order": 204,
+    "task": "gauntlex/08-classes-generics/204-shared-animal-behavior/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/06_classes.ts#L66",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B7.1",
+    "order": 205,
+    "task": "gauntlex/08-classes-generics/205-preserve-the-input-type/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/07_generics.ts#L20",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B7.2",
+    "order": 206,
+    "task": "gauntlex/08-classes-generics/206-first-generic-item/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/07_generics.ts#L30",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B7.3",
+    "order": 207,
+    "task": "gauntlex/08-classes-generics/207-compare-lengths/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/07_generics.ts#L40",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B7.4",
+    "order": 208,
+    "task": "gauntlex/08-classes-generics/208-property-by-key/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/07_generics.ts#L52",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "E07",
+    "order": 209,
+    "task": "gauntlex/08-classes-generics/209-swap-a-generic-pair/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/7/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B8.1",
+    "order": 210,
+    "task": "gauntlex/08-classes-generics/210-shape-variants/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/08_discriminated_unions.ts#L29",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B8.2",
+    "order": 211,
+    "task": "gauntlex/08-classes-generics/211-calculate-shape-area/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/08_discriminated_unions.ts#L42",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B8.3",
+    "order": 212,
+    "task": "gauntlex/08-classes-generics/212-exhaustive-description/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/08_discriminated_unions.ts#L55",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B8.4",
+    "order": 213,
+    "task": "gauntlex/08-classes-generics/213-typed-success-or-error/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage2/08_discriminated_unions.ts#L77",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B9.1",
+    "order": 214,
+    "task": "gauntlex/09-utility-async/214-apply-a-partial-update/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/09_utility_types.ts#L39",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B9.2",
+    "order": 215,
+    "task": "gauntlex/09-utility-async/215-public-user-views/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/09_utility_types.ts#L54",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B9.3",
+    "order": 216,
+    "task": "gauntlex/09-utility-async/216-role-permissions/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/09_utility_types.ts#L67",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "E05",
+    "order": 217,
+    "task": "gauntlex/09-utility-async/217-partial-search-criteria/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/5/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "E08",
+    "order": 218,
+    "task": "gauntlex/09-utility-async/218-power-user-composition/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/8/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "E06",
+    "order": 219,
+    "task": "gauntlex/09-utility-async/219-dependent-person-filtering/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/6/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "E09",
+    "order": 220,
+    "task": "gauntlex/09-utility-async/220-one-generic-api-response/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/9/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B12.1",
+    "order": 221,
+    "task": "gauntlex/09-utility-async/221-asynchronous-delay/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/12_async.ts#L25",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B12.2",
+    "order": 222,
+    "task": "gauntlex/09-utility-async/222-fetch-a-simulated-profile/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/12_async.ts#L35",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B12.3",
+    "order": 223,
+    "task": "gauntlex/09-utility-async/223-concurrent-profile-requests/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/12_async.ts#L49",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B12.4",
+    "order": 224,
+    "task": "gauntlex/09-utility-async/224-safe-profile-result/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/12_async.ts#L60",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "E10",
+    "order": 225,
+    "task": "gauntlex/09-utility-async/225-callbacks-to-promises/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/10/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "E11",
+    "order": 226,
+    "task": "gauntlex/09-utility-async/226-declare-a-string-library/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/11/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "E12",
+    "order": 227,
+    "task": "gauntlex/09-utility-async/227-declare-generic-statistics/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/12/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "E13",
+    "order": 228,
+    "task": "gauntlex/09-utility-async/228-extend-a-date-module/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/13/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "E15",
+    "order": 229,
+    "task": "gauntlex/09-utility-async/229-fluent-object-manipulation/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/15/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C13",
+    "order": 230,
+    "task": "gauntlex/10-type-operators/230-first-type-signal/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00013-warm-hello-world/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B4.4",
+    "order": 231,
+    "task": "gauntlex/10-type-operators/231-one-compass-vocabulary/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage1/04_tuples_enums_const.ts#L49",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C18",
+    "order": 232,
+    "task": "gauntlex/10-type-operators/232-tuple-size/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00018-easy-tuple-length/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C14",
+    "order": 233,
+    "task": "gauntlex/10-type-operators/233-first-tuple-position/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00014-easy-first/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C533",
+    "order": 234,
+    "task": "gauntlex/10-type-operators/234-join-two-tuples/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00533-easy-concat/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C3057",
+    "order": 235,
+    "task": "gauntlex/10-type-operators/235-append-a-tuple-item/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/03057-easy-push/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C3060",
+    "order": 236,
+    "task": "gauntlex/10-type-operators/236-prepend-a-tuple-item/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/03060-easy-unshift/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C10",
+    "order": 237,
+    "task": "gauntlex/10-type-operators/237-collect-tuple-members/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00010-medium-tuple-to-union/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C11",
+    "order": 238,
+    "task": "gauntlex/10-type-operators/238-keys-from-a-tuple/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00011-easy-tuple-to-object/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C268",
+    "order": 239,
+    "task": "gauntlex/10-type-operators/239-select-a-conditional-type/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00268-easy-if/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C43",
+    "order": 240,
+    "task": "gauntlex/10-type-operators/240-remove-union-members/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00043-easy-exclude/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B9.4",
+    "order": 241,
+    "task": "gauntlex/10-type-operators/241-optional-property-map/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/09_utility_types.ts#L84",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C4",
+    "order": 242,
+    "task": "gauntlex/10-type-operators/242-select-object-fields/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00004-easy-pick/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B11.1",
+    "order": 243,
+    "task": "gauntlex/10-type-operators/243-readonly-property-map/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/11_mapped_conditional.ts#L24",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C7",
+    "order": 244,
+    "task": "gauntlex/10-type-operators/244-freeze-top-level-fields/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00007-easy-readonly/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B11.2",
+    "order": 245,
+    "task": "gauntlex/10-type-operators/245-writable-property-map/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/11_mapped_conditional.ts#L33",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2793",
+    "order": 246,
+    "task": "gauntlex/10-type-operators/246-make-fields-writable/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02793-medium-mutable/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B11.3",
+    "order": 247,
+    "task": "gauntlex/10-type-operators/247-exclude-absent-types/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/11_mapped_conditional.ts#L43",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B11.4",
+    "order": 248,
+    "task": "gauntlex/10-type-operators/248-infer-element-type/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/11_mapped_conditional.ts#L56",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C3312",
+    "order": 249,
+    "task": "gauntlex/10-type-operators/249-infer-parameter-types/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/03312-easy-parameters/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2",
+    "order": 250,
+    "task": "gauntlex/10-type-operators/250-infer-a-return-type/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00002-medium-return-type/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C62",
+    "order": 251,
+    "task": "gauntlex/10-type-operators/251-find-a-tagged-member/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00062-medium-type-lookup/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C33763",
+    "order": 252,
+    "task": "gauntlex/10-type-operators/252-union-members-by-key/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/33763-hard-union-to-object-from-key/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C1042",
+    "order": 253,
+    "task": "gauntlex/11-type-equality/253-recognize-never/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/01042-medium-isnever/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C223",
+    "order": 254,
+    "task": "gauntlex/11-type-equality/254-detect-the-any-type/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00223-hard-isany/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C1097",
+    "order": 255,
+    "task": "gauntlex/11-type-equality/255-detect-a-union/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/01097-medium-isunion/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C4484",
+    "order": 256,
+    "task": "gauntlex/11-type-equality/256-distinguish-tuples-and-arrays/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/04484-medium-istuple/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C19749",
+    "order": 257,
+    "task": "gauntlex/11-type-equality/257-exact-type-comparison/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/19749-medium-isequal/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C898",
+    "order": 258,
+    "task": "gauntlex/11-type-equality/258-tuple-membership/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00898-easy-includes/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C18142",
+    "order": 259,
+    "task": "gauntlex/11-type-equality/259-every-element-matches/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/18142-medium-all/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C949",
+    "order": 260,
+    "task": "gauntlex/11-type-equality/260-type-level-truthiness/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00949-medium-anyof/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C527",
+    "order": 261,
+    "task": "gauntlex/12-object-transformations/261-extend-an-object-shape/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00527-medium-append-to-object/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C3",
+    "order": 262,
+    "task": "gauntlex/12-object-transformations/262-remove-object-fields/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00003-medium-omit/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C8",
+    "order": 263,
+    "task": "gauntlex/12-object-transformations/263-selectively-freeze-fields/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00008-medium-readonly-2/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2757",
+    "order": 264,
+    "task": "gauntlex/12-object-transformations/264-selectively-optional-fields/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02757-medium-partialbykeys/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2759",
+    "order": 265,
+    "task": "gauntlex/12-object-transformations/265-selectively-required-fields/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02759-medium-requiredbykeys/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2595",
+    "order": 266,
+    "task": "gauntlex/12-object-transformations/266-select-fields-by-value/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02595-medium-pickbytype/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2852",
+    "order": 267,
+    "task": "gauntlex/12-object-transformations/267-exclude-fields-by-value/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02852-medium-omitbytype/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C599",
+    "order": 268,
+    "task": "gauntlex/12-object-transformations/268-merge-with-precedence/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00599-medium-merge/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C645",
+    "order": 269,
+    "task": "gauntlex/12-object-transformations/269-exclusive-object-fields/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00645-medium-diff/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C1130",
+    "order": 270,
+    "task": "gauntlex/12-object-transformations/270-replace-union-fields/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/01130-medium-replacekeys/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C5821",
+    "order": 271,
+    "task": "gauntlex/12-object-transformations/271-transform-field-values/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/05821-medium-maptypes/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C1367",
+    "order": 272,
+    "task": "gauntlex/12-object-transformations/272-drop-index-signatures/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/01367-medium-remove-index-signature/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2828",
+    "order": 273,
+    "task": "gauntlex/12-object-transformations/273-public-class-members/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02828-hard-classpublickeys/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C57",
+    "order": 274,
+    "task": "gauntlex/12-object-transformations/274-keep-required-fields/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00057-hard-get-required/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C59",
+    "order": 275,
+    "task": "gauntlex/12-object-transformations/275-keep-optional-fields/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00059-hard-get-optional/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C89",
+    "order": 276,
+    "task": "gauntlex/12-object-transformations/276-find-required-keys/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00089-hard-required-keys/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C90",
+    "order": 277,
+    "task": "gauntlex/12-object-transformations/277-find-optional-keys/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00090-hard-optional-keys/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2857",
+    "order": 278,
+    "task": "gauntlex/12-object-transformations/278-check-required-keys/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02857-hard-isrequiredkey/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C5181",
+    "order": 279,
+    "task": "gauntlex/12-object-transformations/279-find-writable-keys/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/05181-hard-mutable-keys/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C5",
+    "order": 280,
+    "task": "gauntlex/12-object-transformations/280-find-readonly-keys/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00005-extreme-readonly-keys/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C12",
+    "order": 281,
+    "task": "gauntlex/12-object-transformations/281-fluent-configuration/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00012-medium-chainable-options/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C4179",
+    "order": 282,
+    "task": "gauntlex/12-object-transformations/282-reverse-key-value-mapping/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/04179-medium-flip/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C28333",
+    "order": 283,
+    "task": "gauntlex/12-object-transformations/283-public-object-fields/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/28333-medium-public-type/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C29650",
+    "order": 284,
+    "task": "gauntlex/12-object-transformations/284-lift-nested-fields/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/29650-medium-extracttoobject/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2946",
+    "order": 285,
+    "task": "gauntlex/12-object-transformations/285-object-entry-union/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02946-medium-objectentries/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2949",
+    "order": 286,
+    "task": "gauntlex/12-object-transformations/286-rebuild-from-entries/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02949-hard-objectfromentries/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C27932",
+    "order": 287,
+    "task": "gauntlex/12-object-transformations/287-merge-object-collection/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/27932-medium-mergeall/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C9160",
+    "order": 288,
+    "task": "gauntlex/12-object-transformations/288-assign-object-properties/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/09160-hard-assign/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C28143",
+    "order": 289,
+    "task": "gauntlex/12-object-transformations/289-optional-undefined-fields/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/28143-hard-optionalundefined/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C15",
+    "order": 290,
+    "task": "gauntlex/13-recursive-tuples/290-last-tuple-position/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00015-medium-last/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C16",
+    "order": 291,
+    "task": "gauntlex/13-recursive-tuples/291-remove-final-item/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00016-medium-pop/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C3062",
+    "order": 292,
+    "task": "gauntlex/13-recursive-tuples/292-remove-first-item/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/03062-medium-shift/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C3192",
+    "order": 293,
+    "task": "gauntlex/13-recursive-tuples/293-reverse-a-tuple/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/03192-medium-reverse/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C34007",
+    "order": 294,
+    "task": "gauntlex/13-recursive-tuples/294-compare-tuple-sizes/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/34007-medium-compare-array-length/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C18220",
+    "order": 295,
+    "task": "gauntlex/13-recursive-tuples/295-select-matching-items/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/18220-medium-filter/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C399",
+    "order": 296,
+    "task": "gauntlex/13-recursive-tuples/296-filter-by-type/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00399-hard-tuple-filter/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C5117",
+    "order": 297,
+    "task": "gauntlex/13-recursive-tuples/297-remove-matching-items/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/05117-medium-without/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C25170",
+    "order": 298,
+    "task": "gauntlex/13-recursive-tuples/298-replace-first-match/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/25170-medium-replace-first/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C5153",
+    "order": 299,
+    "task": "gauntlex/13-recursive-tuples/299-locate-first-match/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/05153-medium-indexof/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C5317",
+    "order": 300,
+    "task": "gauntlex/13-recursive-tuples/300-locate-last-match/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/05317-medium-lastindexof/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C5360",
+    "order": 301,
+    "task": "gauntlex/13-recursive-tuples/301-distinct-tuple-items/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/05360-medium-unique/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C27958",
+    "order": 302,
+    "task": "gauntlex/13-recursive-tuples/302-detect-repeated-items/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/27958-medium-checkrepeatedtuple/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C9898",
+    "order": 303,
+    "task": "gauntlex/13-recursive-tuples/303-find-single-occurrences/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/09898-medium-zhao-chu-mu-biao-shu-zu-zhong-zhi-chu-xian-guo-yi-ci-de-yuan-su/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C9896",
+    "order": 304,
+    "task": "gauntlex/13-recursive-tuples/304-middle-tuple-positions/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/09896-medium-get-middle-element/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C4471",
+    "order": 305,
+    "task": "gauntlex/13-recursive-tuples/305-zip-two-tuples/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/04471-medium-zip/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C4499",
+    "order": 306,
+    "task": "gauntlex/13-recursive-tuples/306-chunk-a-tuple/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/04499-medium-chunk/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C4518",
+    "order": 307,
+    "task": "gauntlex/13-recursive-tuples/307-fill-a-slice/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/04518-medium-fill/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C34286",
+    "order": 308,
+    "task": "gauntlex/13-recursive-tuples/308-take-tuple-items/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/34286-hard-take-elements/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C216",
+    "order": 309,
+    "task": "gauntlex/13-recursive-tuples/309-slice-a-tuple/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00216-extreme-slice/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C459",
+    "order": 310,
+    "task": "gauntlex/13-recursive-tuples/310-flatten-nested-tuples/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00459-medium-flatten/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C3243",
+    "order": 311,
+    "task": "gauntlex/13-recursive-tuples/311-bound-the-flattening-depth/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/03243-medium-flattendepth/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C3188",
+    "order": 312,
+    "task": "gauntlex/13-recursive-tuples/312-build-nested-keys/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/03188-medium-tuple-to-nested-object/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C25270",
+    "order": 313,
+    "task": "gauntlex/13-recursive-tuples/313-transpose-a-matrix/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/25270-medium-transpose/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C35191",
+    "order": 314,
+    "task": "gauntlex/13-recursive-tuples/314-matrix-diagonal/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/35191-medium-trace/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C9989",
+    "order": 315,
+    "task": "gauntlex/13-recursive-tuples/315-count-nested-items/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/09989-medium-tong-ji-shu-zu-zhong-de-yuan-su-ge-shu/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C7544",
+    "order": 316,
+    "task": "gauntlex/13-recursive-tuples/316-construct-a-fixed-size-tuple/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/07544-medium-construct-tuple/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "B11.5",
+    "order": 317,
+    "task": "gauntlex/14-template-literals/317-event-handler-names/README.md",
+    "source": "birsi/typescript-training",
+    "original_source_slot": "sources/typescript-training/exercises/stage3/11_mapped_conditional.ts#L70",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2688",
+    "order": 318,
+    "task": "gauntlex/14-template-literals/318-check-a-prefix/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02688-medium-startswith/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2693",
+    "order": 319,
+    "task": "gauntlex/14-template-literals/319-check-a-suffix/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02693-medium-endswith/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C110",
+    "order": 320,
+    "task": "gauntlex/14-template-literals/320-capitalize-initial/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00110-medium-capitalize/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C35991",
+    "order": 321,
+    "task": "gauntlex/14-template-literals/321-uppercase-literal-text/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/35991-medium-myuppercase/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C35252",
+    "order": 322,
+    "task": "gauntlex/14-template-literals/322-recognize-alphabetic-characters/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/35252-medium-isalphabet/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C106",
+    "order": 323,
+    "task": "gauntlex/14-template-literals/323-trim-leading-whitespace/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00106-medium-trimleft/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C4803",
+    "order": 324,
+    "task": "gauntlex/14-template-literals/324-trim-trailing-whitespace/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/04803-medium-trim-right/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C108",
+    "order": 325,
+    "task": "gauntlex/14-template-literals/325-trim-outer-whitespace/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00108-medium-trim/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C116",
+    "order": 326,
+    "task": "gauntlex/14-template-literals/326-replace-first-substring/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00116-medium-replace/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C119",
+    "order": 327,
+    "task": "gauntlex/14-template-literals/327-replace-all-substrings/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00119-medium-replaceall/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C529",
+    "order": 328,
+    "task": "gauntlex/14-template-literals/328-unsigned-decimal-text/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00529-medium-absolute/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C5140",
+    "order": 329,
+    "task": "gauntlex/14-template-literals/329-remove-fractional-text/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/05140-medium-trunc/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C10969",
+    "order": 330,
+    "task": "gauntlex/14-template-literals/330-recognize-integer-literals/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/10969-medium-integer/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C300",
+    "order": 331,
+    "task": "gauntlex/14-template-literals/331-parse-a-numeric-literal/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00300-hard-string-to-number/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C531",
+    "order": 332,
+    "task": "gauntlex/14-template-literals/332-collect-character-types/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00531-medium-string-to-union/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2070",
+    "order": 333,
+    "task": "gauntlex/14-template-literals/333-drop-a-character/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02070-medium-drop-char/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2059",
+    "order": 334,
+    "task": "gauntlex/14-template-literals/334-drop-a-character-set/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02059-hard-drop-string/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C298",
+    "order": 335,
+    "task": "gauntlex/14-template-literals/335-count-literal-characters/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00298-medium-length-of-string/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C1978",
+    "order": 336,
+    "task": "gauntlex/14-template-literals/336-parse-a-percentage/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/01978-medium-percentage-parser/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C5310",
+    "order": 337,
+    "task": "gauntlex/14-template-literals/337-join-literal-text/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/05310-medium-join/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C612",
+    "order": 338,
+    "task": "gauntlex/14-template-literals/338-convert-to-kebab-case/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00612-medium-kebabcase/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C114",
+    "order": 339,
+    "task": "gauntlex/14-template-literals/339-convert-to-camel-case/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00114-hard-camelcase/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C19458",
+    "order": 340,
+    "task": "gauntlex/14-template-literals/340-convert-to-snake-case/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/19458-hard-snakecase/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C112",
+    "order": 341,
+    "task": "gauntlex/14-template-literals/341-capitalize-every-word/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00112-hard-capitalizewords/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C3326",
+    "order": 342,
+    "task": "gauntlex/14-template-literals/342-generate-css-bem-names/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/03326-medium-bem-style-string/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C191",
+    "order": 343,
+    "task": "gauntlex/15-function-types/343-append-a-function-parameter/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00191-medium-append-argument/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C3196",
+    "order": 344,
+    "task": "gauntlex/15-function-types/344-reverse-function-parameters/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/03196-medium-flip-arguments/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C189",
+    "order": 345,
+    "task": "gauntlex/15-function-types/345-unwrap-nested-promises/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00189-easy-awaited/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C20",
+    "order": 346,
+    "task": "gauntlex/15-function-types/346-infer-promise-collections/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00020-medium-promise-all/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C32427",
+    "order": 347,
+    "task": "gauntlex/15-function-types/347-unbox-nested-values/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/32427-hard-unbox/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C17",
+    "order": 348,
+    "task": "gauntlex/15-function-types/348-curry-one-argument-at-a-time/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00017-hard-currying-1/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C462",
+    "order": 349,
+    "task": "gauntlex/15-function-types/349-curry-argument-groups/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00462-extreme-currying-2/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C847",
+    "order": 350,
+    "task": "gauntlex/15-function-types/350-curried-literal-join/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00847-hard-string-join/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "E14",
+    "order": 351,
+    "task": "gauntlex/15-function-types/351-type-a-composable-utility-library/README.md",
+    "source": "typescript-exercises/typescript-exercises",
+    "original_source_slot": "sources/typescript-exercises/src/exercises/14/index.ts",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C9",
+    "order": 352,
+    "task": "gauntlex/16-deep-objects/352-freeze-nested-fields/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00009-medium-deep-readonly/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C17973",
+    "order": 353,
+    "task": "gauntlex/16-deep-objects/353-make-nested-fields-writable/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/17973-medium-deepmutable/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C16259",
+    "order": 354,
+    "task": "gauntlex/16-deep-objects/354-widen-literal-leaves/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/16259-medium-to-primitive/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C472",
+    "order": 355,
+    "task": "gauntlex/16-deep-objects/355-create-an-enum-like-object/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00472-hard-tuple-to-enum-object/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C9775",
+    "order": 356,
+    "task": "gauntlex/16-deep-objects/356-capitalize-nested-keys/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/09775-hard-capitalize-nest-object-keys/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C1383",
+    "order": 357,
+    "task": "gauntlex/16-deep-objects/357-camelize-nested-keys/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/01383-hard-camelize/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C270",
+    "order": 358,
+    "task": "gauntlex/16-deep-objects/358-resolve-a-property-path/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00270-hard-typed-get/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C29785",
+    "order": 359,
+    "task": "gauntlex/16-deep-objects/359-remove-a-nested-path/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/29785-medium-deep-omit/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C15260",
+    "order": 360,
+    "task": "gauntlex/16-deep-objects/360-tree-paths-as-tuples/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/15260-hard-tree-path-array/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C7258",
+    "order": 361,
+    "task": "gauntlex/16-deep-objects/361-enumerate-property-paths/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/07258-hard-object-key-paths/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C956",
+    "order": 362,
+    "task": "gauntlex/16-deep-objects/362-select-nested-paths/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00956-hard-deeppick/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C26401",
+    "order": 363,
+    "task": "gauntlex/16-deep-objects/363-interpret-a-json-schema/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/26401-medium-json-schema-to-typescript/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2822",
+    "order": 364,
+    "task": "gauntlex/17-parsers/364-split-literal-text/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02822-hard-split/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C4037",
+    "order": 365,
+    "task": "gauntlex/17-parsers/365-mirror-text-predicate/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/04037-hard-ispalindrome/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C9142",
+    "order": 366,
+    "task": "gauntlex/17-parsers/366-detect-repeated-characters/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/09142-medium-checkrepeatedchars/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C9286",
+    "order": 367,
+    "task": "gauntlex/17-parsers/367-first-unique-character-position/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/09286-medium-firstuniquecharindex/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C21104",
+    "order": 368,
+    "task": "gauntlex/17-parsers/368-find-substring-positions/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/21104-medium-findall/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C35045",
+    "order": 369,
+    "task": "gauntlex/17-parsers/369-shared-string-prefix/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/35045-medium-longest-common-prefix/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C9616",
+    "order": 370,
+    "task": "gauntlex/17-parsers/370-extract-route-parameters/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/09616-medium-parse-url-params/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C147",
+    "order": 371,
+    "task": "gauntlex/17-parsers/371-parse-printf-controls/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00147-hard-c-printf-parser/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C545",
+    "order": 372,
+    "task": "gauntlex/17-parsers/372-infer-a-printf-function/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00545-hard-printf/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C14188",
+    "order": 373,
+    "task": "gauntlex/17-parsers/373-encode-and-decode-runs/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/14188-hard-run-length-encoding/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C9155",
+    "order": 374,
+    "task": "gauntlex/17-parsers/374-validate-month-and-day/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/09155-hard-validdate/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C33345",
+    "order": 375,
+    "task": "gauntlex/17-parsers/375-infer-dynamic-routes/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/33345-extreme-dynamic-route/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C151",
+    "order": 376,
+    "task": "gauntlex/17-parsers/376-parse-query-parameters/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00151-extreme-query-string-parser/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C6228",
+    "order": 377,
+    "task": "gauntlex/17-parsers/377-parse-a-json-subset/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/06228-extreme-json-parser/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C30301",
+    "order": 378,
+    "task": "gauntlex/18-numeric-types/378-recognize-odd-literals/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/30301-medium-isodd/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C25747",
+    "order": 379,
+    "task": "gauntlex/18-numeric-types/379-recognize-negative-literals/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/25747-hard-isnegativenumber/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C7561",
+    "order": 380,
+    "task": "gauntlex/18-numeric-types/380-subtract-type-level-numbers/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/07561-extreme-subtract/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C4182",
+    "order": 381,
+    "task": "gauntlex/18-numeric-types/381-fibonacci-at-compile-time/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/04182-medium-fibonacci-sequence/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C27152",
+    "order": 382,
+    "task": "gauntlex/18-numeric-types/382-triangular-numbers/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/27152-medium-triangular-number/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C27133",
+    "order": 383,
+    "task": "gauntlex/18-numeric-types/383-square-a-literal/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/27133-medium-square/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C8640",
+    "order": 384,
+    "task": "gauntlex/18-numeric-types/384-build-a-numeric-range-union/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/08640-medium-number-range/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C734",
+    "order": 385,
+    "task": "gauntlex/18-numeric-types/385-build-an-ordered-range/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00734-extreme-inclusive-range/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C9384",
+    "order": 386,
+    "task": "gauntlex/18-numeric-types/386-maximum-tuple-value/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/09384-hard-maximum/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C8804",
+    "order": 387,
+    "task": "gauntlex/18-numeric-types/387-pair-sum-predicate/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/08804-hard-two-sum/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C6141",
+    "order": 388,
+    "task": "gauntlex/18-numeric-types/388-decode-binary-text/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/06141-hard-binary-to-decimal/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C30575",
+    "order": 389,
+    "task": "gauntlex/18-numeric-types/389-xor-binary-strings/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/30575-hard-bitwisexor/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C32532",
+    "order": 390,
+    "task": "gauntlex/18-numeric-types/390-binary-tuple-addition/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/32532-hard-binary-addition/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C2257",
+    "order": 391,
+    "task": "gauntlex/18-numeric-types/391-decrement-a-literal/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/02257-medium-minusone/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C4425",
+    "order": 392,
+    "task": "gauntlex/18-numeric-types/392-compare-large-literals/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/04425-medium-greater-than/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C274",
+    "order": 393,
+    "task": "gauntlex/18-numeric-types/393-compare-signed-integers/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00274-extreme-integers-comparator/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C476",
+    "order": 394,
+    "task": "gauntlex/18-numeric-types/394-decimal-string-addition/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00476-extreme-sum/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C517",
+    "order": 395,
+    "task": "gauntlex/18-numeric-types/395-decimal-string-multiplication/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00517-extreme-multiply/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C741",
+    "order": 396,
+    "task": "gauntlex/18-numeric-types/396-sort-numeric-tuples/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00741-extreme-sort/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C31447",
+    "order": 397,
+    "task": "gauntlex/18-numeric-types/397-count-inversions/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/31447-extreme-countreversepairs/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C14080",
+    "order": 398,
+    "task": "gauntlex/18-numeric-types/398-fizzbuzz-sequence-types/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/14080-hard-fizzbuzz/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C30958",
+    "order": 399,
+    "task": "gauntlex/18-numeric-types/399-build-pascal-s-triangle/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/30958-medium-pascals-triangle/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C13580",
+    "order": 400,
+    "task": "gauntlex/19-union-algebra/400-replace-union-alternatives/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/13580-hard-replace-union/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C5423",
+    "order": 401,
+    "task": "gauntlex/19-union-algebra/401-common-type-members/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/05423-hard-intersection/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C55",
+    "order": 402,
+    "task": "gauntlex/19-union-algebra/402-intersect-union-members/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00055-hard-union-to-intersection/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C730",
+    "order": 403,
+    "task": "gauntlex/19-union-algebra/403-convert-union-to-tuple/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00730-hard-union-to-tuple/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C27862",
+    "order": 404,
+    "task": "gauntlex/19-union-algebra/404-cartesian-type-product/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/27862-medium-cartesianproduct/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C21106",
+    "order": 405,
+    "task": "gauntlex/19-union-algebra/405-ordered-modifier-pairs/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/21106-medium-zu-he-jian-lei-xing-combination-key-type/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C8987",
+    "order": 406,
+    "task": "gauntlex/19-union-algebra/406-tuple-subsequences/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/08987-medium-subsequence/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C296",
+    "order": 407,
+    "task": "gauntlex/19-union-algebra/407-permute-union-members/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00296-medium-permutation/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C21220",
+    "order": 408,
+    "task": "gauntlex/19-union-algebra/408-permute-tuple-positions/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/21220-medium-permutations-of-tuple/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C4260",
+    "order": 409,
+    "task": "gauntlex/19-union-algebra/409-generate-character-combinations/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/04260-medium-nomiwase/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C8767",
+    "order": 410,
+    "task": "gauntlex/19-union-algebra/410-generate-word-combinations/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/08767-medium-combination/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C34857",
+    "order": 411,
+    "task": "gauntlex/19-union-algebra/411-defined-property-subsets/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/34857-medium-defined-partial-record/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C869",
+    "order": 412,
+    "task": "gauntlex/19-union-algebra/412-expand-nested-union-alternatives/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00869-extreme-distributeunions/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C6",
+    "order": 413,
+    "task": "gauntlex/20-contextual-types/413-contextual-component-state/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00006-hard-simple-vue/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C213",
+    "order": 414,
+    "task": "gauntlex/20-contextual-types/414-contextual-component-props/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00213-hard-vue-basic-props/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C1290",
+    "order": 415,
+    "task": "gauntlex/20-contextual-types/415-typed-store-context/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/01290-hard-pinia/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C553",
+    "order": 416,
+    "task": "gauntlex/20-contextual-types/416-distinct-nested-object-identity/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00553-hard-deep-object-to-unique/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C30178",
+    "order": 417,
+    "task": "gauntlex/20-contextual-types/417-constrain-unique-items/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/30178-hard-unique-items/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C697",
+    "order": 418,
+    "task": "gauntlex/20-contextual-types/418-attach-ordered-type-tags/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00697-extreme-tag/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C925",
+    "order": 419,
+    "task": "gauntlex/20-contextual-types/419-brand-array-indices/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00925-extreme-assert-array-index/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C3376",
+    "order": 420,
+    "task": "gauntlex/21-recursive-algorithms/420-traverse-a-binary-tree/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/03376-medium-inordertraversal/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C30430",
+    "order": 421,
+    "task": "gauntlex/21-recursive-algorithms/421-plan-hanoi-moves/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/30430-medium-tower-of-hanoi/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C31797",
+    "order": 422,
+    "task": "gauntlex/21-recursive-algorithms/422-validate-grouped-sudoku/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/31797-hard-sudoku/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C35314",
+    "order": 423,
+    "task": "gauntlex/21-recursive-algorithms/423-validate-flat-sudoku/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/35314-hard-valid-sudoku/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C651",
+    "order": 424,
+    "task": "gauntlex/22-compiler-scale/424-count-long-literal-strings/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/00651-hard-length-of-string-2/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C31824",
+    "order": 425,
+    "task": "gauntlex/22-compiler-scale/425-scale-literal-string-length/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/31824-hard-length-of-string-3/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C30970",
+    "order": 426,
+    "task": "gauntlex/22-compiler-scale/426-recognize-fixed-string-literals/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/30970-medium-shitariteraru/README.md",
+    "adaptation": "MIT adaptation"
+  },
+  {
+    "id": "C31997",
+    "order": 427,
+    "task": "gauntlex/22-compiler-scale/427-intersect-parameter-lists/README.md",
+    "source": "type-challenges/type-challenges",
+    "original_source_slot": "sources/type-challenges/questions/31997-extreme-parameter-intersection/README.md",
+    "adaptation": "MIT adaptation"
+  }
+]

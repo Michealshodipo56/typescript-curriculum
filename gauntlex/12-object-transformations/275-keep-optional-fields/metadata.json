@@ -1,0 +1,15 @@
+{
+  "id": "C59",
+  "slug": "typescript-c59",
+  "title": "Keep Optional Fields",
+  "module": "12-object-transformations",
+  "order": 275,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/12-object-transformations/275-keep-optional-fields/README.md",
+  "entrypoint": "sources/type-challenges/questions/00059-hard-get-optional/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00059-hard-get-optional/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

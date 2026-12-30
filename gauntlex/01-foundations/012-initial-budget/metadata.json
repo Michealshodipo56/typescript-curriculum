@@ -1,0 +1,15 @@
+{
+  "id": "G27",
+  "slug": "typescript-g27",
+  "title": "Initial Budget",
+  "module": "01-foundations",
+  "order": 12,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/012-initial-budget/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

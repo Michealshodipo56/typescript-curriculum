@@ -1,0 +1,17 @@
+{
+  "id": "C17973",
+  "slug": "typescript-c17973",
+  "title": "Make Nested Fields Writable",
+  "module": "16-deep-objects",
+  "order": 353,
+  "difficulty": "medium",
+  "prerequisites": [
+    "C9"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/16-deep-objects/353-make-nested-fields-writable/README.md",
+  "entrypoint": "sources/type-challenges/questions/17973-medium-deepmutable/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/17973-medium-deepmutable/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

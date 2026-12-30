@@ -1,0 +1,15 @@
+{
+  "id": "C35314",
+  "slug": "typescript-c35314",
+  "title": "Validate Flat Sudoku",
+  "module": "21-recursive-algorithms",
+  "order": 423,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/21-recursive-algorithms/423-validate-flat-sudoku/README.md",
+  "entrypoint": "sources/type-challenges/questions/35314-hard-valid-sudoku/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/35314-hard-valid-sudoku/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

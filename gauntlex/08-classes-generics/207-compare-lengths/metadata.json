@@ -1,0 +1,15 @@
+{
+  "id": "B7.3",
+  "slug": "typescript-b7-3",
+  "title": "Compare Lengths",
+  "module": "08-classes-generics",
+  "order": 207,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/08-classes-generics/207-compare-lengths/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage2/07_generics.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage2/07_generics.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

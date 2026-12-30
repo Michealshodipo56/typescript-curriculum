@@ -1,0 +1,15 @@
+{
+  "id": "G163",
+  "slug": "typescript-g163",
+  "title": "Partition Scores",
+  "module": "07-data-transformations",
+  "order": 186,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/186-partition-scores/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

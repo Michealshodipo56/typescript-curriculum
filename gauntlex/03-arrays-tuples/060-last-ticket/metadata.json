@@ -1,0 +1,15 @@
+{
+  "id": "G45",
+  "slug": "typescript-g45",
+  "title": "Last Ticket",
+  "module": "03-arrays-tuples",
+  "order": 60,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/060-last-ticket/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

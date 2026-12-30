@@ -1,0 +1,15 @@
+{
+  "id": "G89",
+  "slug": "typescript-g89",
+  "title": "Flexible Total",
+  "module": "06-function-contracts",
+  "order": 159,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/06-function-contracts/159-flexible-total/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

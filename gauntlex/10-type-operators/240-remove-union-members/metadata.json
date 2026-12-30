@@ -1,0 +1,15 @@
+{
+  "id": "C43",
+  "slug": "typescript-c43",
+  "title": "Remove Union Members",
+  "module": "10-type-operators",
+  "order": 240,
+  "difficulty": "easy",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/10-type-operators/240-remove-union-members/README.md",
+  "entrypoint": "sources/type-challenges/questions/00043-easy-exclude/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00043-easy-exclude/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "B4.3",
+  "slug": "typescript-b4-3",
+  "title": "Immutable Price List",
+  "module": "03-arrays-tuples",
+  "order": 80,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/03-arrays-tuples/080-immutable-price-list/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage1/04_tuples_enums_const.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage1/04_tuples_enums_const.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

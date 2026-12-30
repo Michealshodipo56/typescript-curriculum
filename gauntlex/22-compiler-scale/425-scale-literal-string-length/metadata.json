@@ -1,0 +1,17 @@
+{
+  "id": "C31824",
+  "slug": "typescript-c31824",
+  "title": "Scale Literal String Length",
+  "module": "22-compiler-scale",
+  "order": 425,
+  "difficulty": "hard",
+  "prerequisites": [
+    "C651"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/22-compiler-scale/425-scale-literal-string-length/README.md",
+  "entrypoint": "sources/type-challenges/questions/31824-hard-length-of-string-3/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/31824-hard-length-of-string-3/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}
