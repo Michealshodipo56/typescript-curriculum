@@ -1,0 +1,17 @@
+{
+  "id": "G114",
+  "slug": "typescript-g114",
+  "title": "Difference List",
+  "module": "07-data-transformations",
+  "order": 191,
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "G113"
+  ],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/191-difference-list/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

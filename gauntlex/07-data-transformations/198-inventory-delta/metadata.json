@@ -1,0 +1,15 @@
+{
+  "id": "G115",
+  "slug": "typescript-g115",
+  "title": "Inventory Delta",
+  "module": "07-data-transformations",
+  "order": 198,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/198-inventory-delta/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

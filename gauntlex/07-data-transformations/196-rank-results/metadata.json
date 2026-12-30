@@ -1,0 +1,15 @@
+{
+  "id": "G110",
+  "slug": "typescript-g110",
+  "title": "Rank Results",
+  "module": "07-data-transformations",
+  "order": 196,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/196-rank-results/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

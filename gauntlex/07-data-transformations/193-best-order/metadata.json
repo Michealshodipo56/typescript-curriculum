@@ -1,0 +1,15 @@
+{
+  "id": "G107",
+  "slug": "typescript-g107",
+  "title": "Best Order",
+  "module": "07-data-transformations",
+  "order": 193,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/193-best-order/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

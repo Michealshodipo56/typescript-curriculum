@@ -1,0 +1,15 @@
+{
+  "id": "G165",
+  "slug": "typescript-g165",
+  "title": "Flatten One Level",
+  "module": "07-data-transformations",
+  "order": 187,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/187-flatten-one-level/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

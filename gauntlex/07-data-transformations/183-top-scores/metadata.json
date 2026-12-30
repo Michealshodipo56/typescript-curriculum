@@ -1,0 +1,15 @@
+{
+  "id": "G153",
+  "slug": "typescript-g153",
+  "title": "Top Scores",
+  "module": "07-data-transformations",
+  "order": 183,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/07-data-transformations/183-top-scores/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}
