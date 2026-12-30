@@ -1,0 +1,15 @@
+{
+  "id": "G58",
+  "slug": "typescript-g58",
+  "title": "Delivery Zone",
+  "module": "02-conditions-unions",
+  "order": 46,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/046-delivery-zone/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

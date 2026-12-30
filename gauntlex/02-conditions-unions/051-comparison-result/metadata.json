@@ -1,0 +1,15 @@
+{
+  "id": "G67",
+  "slug": "typescript-g67",
+  "title": "Comparison Result",
+  "module": "02-conditions-unions",
+  "order": 51,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/051-comparison-result/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

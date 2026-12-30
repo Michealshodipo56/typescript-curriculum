@@ -1,0 +1,15 @@
+{
+  "id": "G11",
+  "slug": "typescript-g11",
+  "title": "Login Choice",
+  "module": "02-conditions-unions",
+  "order": 29,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/029-login-choice/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

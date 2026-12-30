@@ -1,0 +1,15 @@
+{
+  "id": "B3.1",
+  "slug": "typescript-b3-1",
+  "title": "Flexible Identifier",
+  "module": "02-conditions-unions",
+  "order": 53,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/02-conditions-unions/053-flexible-identifier/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage1/03_unions_narrowing.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage1/03_unions_narrowing.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

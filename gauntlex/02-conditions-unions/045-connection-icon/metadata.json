@@ -1,0 +1,15 @@
+{
+  "id": "G39",
+  "slug": "typescript-g39",
+  "title": "Connection Icon",
+  "module": "02-conditions-unions",
+  "order": 45,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/045-connection-icon/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

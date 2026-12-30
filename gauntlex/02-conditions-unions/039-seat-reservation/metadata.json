@@ -1,0 +1,15 @@
+{
+  "id": "G22",
+  "slug": "typescript-g22",
+  "title": "Seat Reservation",
+  "module": "02-conditions-unions",
+  "order": 39,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/039-seat-reservation/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

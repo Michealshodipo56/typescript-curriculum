@@ -1,0 +1,15 @@
+{
+  "id": "G97",
+  "slug": "typescript-g97",
+  "title": "Weekend Gate",
+  "module": "02-conditions-unions",
+  "order": 57,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/057-weekend-gate/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G18",
+  "slug": "typescript-g18",
+  "title": "Overtime Hours",
+  "module": "02-conditions-unions",
+  "order": 37,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/037-overtime-hours/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

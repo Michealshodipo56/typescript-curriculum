@@ -1,0 +1,15 @@
+{
+  "id": "G19",
+  "slug": "typescript-g19",
+  "title": "Passcode Match",
+  "module": "02-conditions-unions",
+  "order": 41,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/041-passcode-match/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

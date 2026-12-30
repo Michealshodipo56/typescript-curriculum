@@ -1,0 +1,15 @@
+{
+  "id": "G15",
+  "slug": "typescript-g15",
+  "title": "Even Seat",
+  "module": "02-conditions-unions",
+  "order": 33,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/033-even-seat/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

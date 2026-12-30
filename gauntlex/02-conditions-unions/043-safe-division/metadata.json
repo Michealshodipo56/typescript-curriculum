@@ -1,0 +1,15 @@
+{
+  "id": "G24",
+  "slug": "typescript-g24",
+  "title": "Safe Division",
+  "module": "02-conditions-unions",
+  "order": 43,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/043-safe-division/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

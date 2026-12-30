@@ -1,0 +1,15 @@
+{
+  "id": "G16",
+  "slug": "typescript-g16",
+  "title": "Leap-Free Cycle",
+  "module": "02-conditions-unions",
+  "order": 34,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/034-leap-free-cycle/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

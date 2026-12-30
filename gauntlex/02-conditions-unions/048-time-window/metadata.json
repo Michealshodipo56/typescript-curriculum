@@ -1,0 +1,15 @@
+{
+  "id": "G63",
+  "slug": "typescript-g63",
+  "title": "Time Window",
+  "module": "02-conditions-unions",
+  "order": 48,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/02-conditions-unions/048-time-window/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}
