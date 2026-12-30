@@ -1,0 +1,17 @@
+{
+  "id": "C1290",
+  "slug": "typescript-c1290",
+  "title": "Typed Store Context",
+  "module": "20-contextual-types",
+  "order": 415,
+  "difficulty": "hard",
+  "prerequisites": [
+    "C213"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/20-contextual-types/415-typed-store-context/README.md",
+  "entrypoint": "sources/type-challenges/questions/01290-hard-pinia/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/01290-hard-pinia/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}
