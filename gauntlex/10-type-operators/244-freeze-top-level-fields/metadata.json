@@ -1,0 +1,15 @@
+{
+  "id": "C7",
+  "slug": "typescript-c7",
+  "title": "Freeze Top-Level Fields",
+  "module": "10-type-operators",
+  "order": 244,
+  "difficulty": "easy",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/10-type-operators/244-freeze-top-level-fields/README.md",
+  "entrypoint": "sources/type-challenges/questions/00007-easy-readonly/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00007-easy-readonly/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

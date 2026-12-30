@@ -1,0 +1,15 @@
+{
+  "id": "C33763",
+  "slug": "typescript-c33763",
+  "title": "Union Members by Key",
+  "module": "10-type-operators",
+  "order": 252,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/10-type-operators/252-union-members-by-key/README.md",
+  "entrypoint": "sources/type-challenges/questions/33763-hard-union-to-object-from-key/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/33763-hard-union-to-object-from-key/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}
