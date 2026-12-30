@@ -1,0 +1,15 @@
+{
+  "id": "C3376",
+  "slug": "typescript-c3376",
+  "title": "Traverse a Binary Tree",
+  "module": "21-recursive-algorithms",
+  "order": 420,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/21-recursive-algorithms/420-traverse-a-binary-tree/README.md",
+  "entrypoint": "sources/type-challenges/questions/03376-medium-inordertraversal/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/03376-medium-inordertraversal/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}
