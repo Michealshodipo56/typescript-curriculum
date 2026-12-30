@@ -1,0 +1,15 @@
+{
+  "id": "G73",
+  "slug": "typescript-g73",
+  "title": "Coordinate Shift",
+  "module": "03-arrays-tuples",
+  "order": 75,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/075-coordinate-shift/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G48",
+  "slug": "typescript-g48",
+  "title": "Add Queue Item",
+  "module": "03-arrays-tuples",
+  "order": 62,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/062-add-queue-item/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G43",
+  "slug": "typescript-g43",
+  "title": "Middle Window",
+  "module": "03-arrays-tuples",
+  "order": 61,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/061-middle-window/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

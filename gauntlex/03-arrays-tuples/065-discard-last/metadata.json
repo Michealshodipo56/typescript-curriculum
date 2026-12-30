@@ -1,0 +1,15 @@
+{
+  "id": "G50",
+  "slug": "typescript-g50",
+  "title": "Discard Last",
+  "module": "03-arrays-tuples",
+  "order": 65,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/065-discard-last/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

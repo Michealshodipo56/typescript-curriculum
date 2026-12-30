@@ -1,0 +1,15 @@
+{
+  "id": "G68",
+  "slug": "typescript-g68",
+  "title": "Priority Queue Item",
+  "module": "03-arrays-tuples",
+  "order": 63,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/063-priority-queue-item/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

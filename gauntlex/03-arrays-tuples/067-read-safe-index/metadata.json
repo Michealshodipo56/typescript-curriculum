@@ -1,0 +1,15 @@
+{
+  "id": "G47",
+  "slug": "typescript-g47",
+  "title": "Read Safe Index",
+  "module": "03-arrays-tuples",
+  "order": 67,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/067-read-safe-index/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

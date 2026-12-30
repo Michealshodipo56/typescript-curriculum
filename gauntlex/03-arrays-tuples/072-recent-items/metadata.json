@@ -1,0 +1,15 @@
+{
+  "id": "G69",
+  "slug": "typescript-g69",
+  "title": "Recent Items",
+  "module": "03-arrays-tuples",
+  "order": 72,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/072-recent-items/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

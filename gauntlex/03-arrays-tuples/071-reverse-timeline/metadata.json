@@ -1,0 +1,15 @@
+{
+  "id": "G54",
+  "slug": "typescript-g54",
+  "title": "Reverse Timeline",
+  "module": "03-arrays-tuples",
+  "order": 71,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/071-reverse-timeline/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

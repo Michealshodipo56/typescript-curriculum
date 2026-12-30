@@ -1,0 +1,15 @@
+{
+  "id": "G51",
+  "slug": "typescript-g51",
+  "title": "Replace At Position",
+  "module": "03-arrays-tuples",
+  "order": 68,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/03-arrays-tuples/068-replace-at-position/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}
