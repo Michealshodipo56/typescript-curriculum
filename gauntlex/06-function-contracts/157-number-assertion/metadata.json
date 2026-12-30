@@ -1,0 +1,15 @@
+{
+  "id": "B10.3",
+  "slug": "typescript-b10-3",
+  "title": "Number Assertion",
+  "module": "06-function-contracts",
+  "order": 157,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/06-function-contracts/157-number-assertion/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage3/10_type_guards.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage3/10_type_guards.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G145",
+  "slug": "typescript-g145",
+  "title": "Require Text",
+  "module": "06-function-contracts",
+  "order": 174,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/06-function-contracts/174-require-text/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

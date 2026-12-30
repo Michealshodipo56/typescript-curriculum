@@ -1,0 +1,15 @@
+{
+  "id": "G137",
+  "slug": "typescript-g137",
+  "title": "Create Prefixer",
+  "module": "06-function-contracts",
+  "order": 167,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/06-function-contracts/167-create-prefixer/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

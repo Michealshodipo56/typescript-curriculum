@@ -1,0 +1,15 @@
+{
+  "id": "G140",
+  "slug": "typescript-g140",
+  "title": "Unknown Number",
+  "module": "06-function-contracts",
+  "order": 170,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/06-function-contracts/170-unknown-number/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

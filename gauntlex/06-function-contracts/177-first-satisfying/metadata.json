@@ -1,0 +1,15 @@
+{
+  "id": "G150",
+  "slug": "typescript-g150",
+  "title": "First Satisfying",
+  "module": "06-function-contracts",
+  "order": 177,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/06-function-contracts/177-first-satisfying/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

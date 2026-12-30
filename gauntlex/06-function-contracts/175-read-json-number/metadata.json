@@ -1,0 +1,15 @@
+{
+  "id": "G152",
+  "slug": "typescript-g152",
+  "title": "Read JSON Number",
+  "module": "06-function-contracts",
+  "order": 175,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/06-function-contracts/175-read-json-number/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

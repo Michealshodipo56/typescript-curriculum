@@ -1,0 +1,15 @@
+{
+  "id": "B2.5",
+  "slug": "typescript-b2-5",
+  "title": "Unreachable Return",
+  "module": "06-function-contracts",
+  "order": 152,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/06-function-contracts/152-unreachable-return/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage1/02_functions.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage1/02_functions.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

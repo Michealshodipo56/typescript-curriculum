@@ -1,0 +1,17 @@
+{
+  "id": "E04",
+  "slug": "typescript-e04",
+  "title": "Reusable User Guards",
+  "module": "06-function-contracts",
+  "order": 156,
+  "difficulty": "foundation",
+  "prerequisites": [
+    "B10.2"
+  ],
+  "task_type": "typed-api",
+  "instruction_path": "gauntlex/06-function-contracts/156-reusable-user-guards/README.md",
+  "entrypoint": "sources/typescript-exercises/src/exercises/4/index.ts",
+  "existing_check_path": "sources/typescript-exercises/src/exercises/4/test.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "typescript-exercises/typescript-exercises"
+}

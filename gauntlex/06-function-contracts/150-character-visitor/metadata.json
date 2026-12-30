@@ -1,0 +1,15 @@
+{
+  "id": "B2.4",
+  "slug": "typescript-b2-4",
+  "title": "Character Visitor",
+  "module": "06-function-contracts",
+  "order": 150,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/06-function-contracts/150-character-visitor/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage1/02_functions.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage1/02_functions.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

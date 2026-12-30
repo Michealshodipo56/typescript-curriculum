@@ -1,0 +1,15 @@
+{
+  "id": "G88",
+  "slug": "typescript-g88",
+  "title": "Default Format",
+  "module": "06-function-contracts",
+  "order": 158,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/06-function-contracts/158-default-format/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

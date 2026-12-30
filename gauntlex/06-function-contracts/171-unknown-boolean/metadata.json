@@ -1,0 +1,15 @@
+{
+  "id": "G142",
+  "slug": "typescript-g142",
+  "title": "Unknown Boolean",
+  "module": "06-function-contracts",
+  "order": 171,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/06-function-contracts/171-unknown-boolean/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G151",
+  "slug": "typescript-g151",
+  "title": "Always Fail",
+  "module": "06-function-contracts",
+  "order": 180,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/06-function-contracts/180-always-fail/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

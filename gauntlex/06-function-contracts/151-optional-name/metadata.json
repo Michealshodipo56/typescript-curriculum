@@ -1,0 +1,15 @@
+{
+  "id": "G42",
+  "slug": "typescript-g42",
+  "title": "Optional Name",
+  "module": "06-function-contracts",
+  "order": 151,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/06-function-contracts/151-optional-name/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}
