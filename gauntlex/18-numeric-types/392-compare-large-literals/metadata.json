@@ -1,0 +1,15 @@
+{
+  "id": "C4425",
+  "slug": "typescript-c4425",
+  "title": "Compare Large Literals",
+  "module": "18-numeric-types",
+  "order": 392,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/18-numeric-types/392-compare-large-literals/README.md",
+  "entrypoint": "sources/type-challenges/questions/04425-medium-greater-than/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/04425-medium-greater-than/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

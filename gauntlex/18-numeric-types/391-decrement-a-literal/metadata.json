@@ -1,0 +1,15 @@
+{
+  "id": "C2257",
+  "slug": "typescript-c2257",
+  "title": "Decrement a Literal",
+  "module": "18-numeric-types",
+  "order": 391,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/18-numeric-types/391-decrement-a-literal/README.md",
+  "entrypoint": "sources/type-challenges/questions/02257-medium-minusone/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/02257-medium-minusone/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

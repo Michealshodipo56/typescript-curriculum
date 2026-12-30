@@ -1,0 +1,15 @@
+{
+  "id": "C476",
+  "slug": "typescript-c476",
+  "title": "Decimal String Addition",
+  "module": "18-numeric-types",
+  "order": 394,
+  "difficulty": "extreme",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/18-numeric-types/394-decimal-string-addition/README.md",
+  "entrypoint": "sources/type-challenges/questions/00476-extreme-sum/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00476-extreme-sum/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}
