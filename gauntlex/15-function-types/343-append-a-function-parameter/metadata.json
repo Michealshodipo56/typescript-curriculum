@@ -1,0 +1,15 @@
+{
+  "id": "C191",
+  "slug": "typescript-c191",
+  "title": "Append a Function Parameter",
+  "module": "15-function-types",
+  "order": 343,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/15-function-types/343-append-a-function-parameter/README.md",
+  "entrypoint": "sources/type-challenges/questions/00191-medium-append-argument/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00191-medium-append-argument/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

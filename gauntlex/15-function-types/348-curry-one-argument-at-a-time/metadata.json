@@ -1,0 +1,15 @@
+{
+  "id": "C17",
+  "slug": "typescript-c17",
+  "title": "Curry One Argument at a Time",
+  "module": "15-function-types",
+  "order": 348,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/15-function-types/348-curry-one-argument-at-a-time/README.md",
+  "entrypoint": "sources/type-challenges/questions/00017-hard-currying-1/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00017-hard-currying-1/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

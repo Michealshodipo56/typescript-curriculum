@@ -1,0 +1,15 @@
+{
+  "id": "C3196",
+  "slug": "typescript-c3196",
+  "title": "Reverse Function Parameters",
+  "module": "15-function-types",
+  "order": 344,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/15-function-types/344-reverse-function-parameters/README.md",
+  "entrypoint": "sources/type-challenges/questions/03196-medium-flip-arguments/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/03196-medium-flip-arguments/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}
