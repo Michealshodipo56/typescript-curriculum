@@ -1,0 +1,15 @@
+{
+  "id": "C33345",
+  "slug": "typescript-c33345",
+  "title": "Infer Dynamic Routes",
+  "module": "17-parsers",
+  "order": 375,
+  "difficulty": "extreme",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/17-parsers/375-infer-dynamic-routes/README.md",
+  "entrypoint": "sources/type-challenges/questions/33345-extreme-dynamic-route/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/33345-extreme-dynamic-route/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

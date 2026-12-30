@@ -1,0 +1,15 @@
+{
+  "id": "C9142",
+  "slug": "typescript-c9142",
+  "title": "Detect Repeated Characters",
+  "module": "17-parsers",
+  "order": 366,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/17-parsers/366-detect-repeated-characters/README.md",
+  "entrypoint": "sources/type-challenges/questions/09142-medium-checkrepeatedchars/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/09142-medium-checkrepeatedchars/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

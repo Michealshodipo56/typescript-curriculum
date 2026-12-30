@@ -1,0 +1,15 @@
+{
+  "id": "C545",
+  "slug": "typescript-c545",
+  "title": "Infer a Printf Function",
+  "module": "17-parsers",
+  "order": 372,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/17-parsers/372-infer-a-printf-function/README.md",
+  "entrypoint": "sources/type-challenges/questions/00545-hard-printf/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00545-hard-printf/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

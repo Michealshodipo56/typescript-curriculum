@@ -1,0 +1,15 @@
+{
+  "id": "C21104",
+  "slug": "typescript-c21104",
+  "title": "Find Substring Positions",
+  "module": "17-parsers",
+  "order": 368,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/17-parsers/368-find-substring-positions/README.md",
+  "entrypoint": "sources/type-challenges/questions/21104-medium-findall/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/21104-medium-findall/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}
