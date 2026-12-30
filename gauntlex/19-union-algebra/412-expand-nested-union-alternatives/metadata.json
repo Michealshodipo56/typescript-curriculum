@@ -1,0 +1,15 @@
+{
+  "id": "C869",
+  "slug": "typescript-c869",
+  "title": "Expand Nested Union Alternatives",
+  "module": "19-union-algebra",
+  "order": 412,
+  "difficulty": "extreme",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/19-union-algebra/412-expand-nested-union-alternatives/README.md",
+  "entrypoint": "sources/type-challenges/questions/00869-extreme-distributeunions/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00869-extreme-distributeunions/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

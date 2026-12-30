@@ -1,0 +1,15 @@
+{
+  "id": "C8767",
+  "slug": "typescript-c8767",
+  "title": "Generate Word Combinations",
+  "module": "19-union-algebra",
+  "order": 410,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/19-union-algebra/410-generate-word-combinations/README.md",
+  "entrypoint": "sources/type-challenges/questions/08767-medium-combination/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/08767-medium-combination/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

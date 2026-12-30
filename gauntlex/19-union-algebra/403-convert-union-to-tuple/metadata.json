@@ -1,0 +1,15 @@
+{
+  "id": "C730",
+  "slug": "typescript-c730",
+  "title": "Convert Union to Tuple",
+  "module": "19-union-algebra",
+  "order": 403,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/19-union-algebra/403-convert-union-to-tuple/README.md",
+  "entrypoint": "sources/type-challenges/questions/00730-hard-union-to-tuple/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00730-hard-union-to-tuple/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

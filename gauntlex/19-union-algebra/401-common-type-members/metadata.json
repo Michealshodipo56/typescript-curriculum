@@ -1,0 +1,15 @@
+{
+  "id": "C5423",
+  "slug": "typescript-c5423",
+  "title": "Common Type Members",
+  "module": "19-union-algebra",
+  "order": 401,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/19-union-algebra/401-common-type-members/README.md",
+  "entrypoint": "sources/type-challenges/questions/05423-hard-intersection/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/05423-hard-intersection/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C34857",
+  "slug": "typescript-c34857",
+  "title": "Defined Property Subsets",
+  "module": "19-union-algebra",
+  "order": 411,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/19-union-algebra/411-defined-property-subsets/README.md",
+  "entrypoint": "sources/type-challenges/questions/34857-medium-defined-partial-record/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/34857-medium-defined-partial-record/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}
