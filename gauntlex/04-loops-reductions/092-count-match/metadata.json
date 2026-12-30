@@ -1,0 +1,15 @@
+{
+  "id": "G102",
+  "slug": "typescript-g102",
+  "title": "Count Match",
+  "module": "04-loops-reductions",
+  "order": 92,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/092-count-match/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

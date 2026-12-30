@@ -1,0 +1,15 @@
+{
+  "id": "G79",
+  "slug": "typescript-g79",
+  "title": "Factor Product",
+  "module": "04-loops-reductions",
+  "order": 98,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/098-factor-product/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

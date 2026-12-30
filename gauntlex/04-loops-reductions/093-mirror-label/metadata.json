@@ -1,0 +1,15 @@
+{
+  "id": "G103",
+  "slug": "typescript-g103",
+  "title": "Mirror Label",
+  "module": "04-loops-reductions",
+  "order": 93,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/093-mirror-label/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

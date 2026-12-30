@@ -1,0 +1,15 @@
+{
+  "id": "G55",
+  "slug": "typescript-g55",
+  "title": "Count Digits",
+  "module": "04-loops-reductions",
+  "order": 83,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/083-count-digits/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

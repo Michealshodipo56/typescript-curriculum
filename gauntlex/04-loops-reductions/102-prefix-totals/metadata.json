@@ -1,0 +1,15 @@
+{
+  "id": "G76",
+  "slug": "typescript-g76",
+  "title": "Prefix Totals",
+  "module": "04-loops-reductions",
+  "order": 102,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/102-prefix-totals/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

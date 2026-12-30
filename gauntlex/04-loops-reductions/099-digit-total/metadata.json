@@ -1,0 +1,15 @@
+{
+  "id": "G92",
+  "slug": "typescript-g92",
+  "title": "Digit Total",
+  "module": "04-loops-reductions",
+  "order": 99,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/099-digit-total/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

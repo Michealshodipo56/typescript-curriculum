@@ -1,0 +1,15 @@
+{
+  "id": "G86",
+  "slug": "typescript-g86",
+  "title": "Even Sequence",
+  "module": "04-loops-reductions",
+  "order": 96,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/096-even-sequence/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G80",
+  "slug": "typescript-g80",
+  "title": "Longest Run",
+  "module": "04-loops-reductions",
+  "order": 111,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/111-longest-run/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

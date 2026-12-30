@@ -1,0 +1,15 @@
+{
+  "id": "G96",
+  "slug": "typescript-g96",
+  "title": "Daily Minimum",
+  "module": "04-loops-reductions",
+  "order": 87,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/087-daily-minimum/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

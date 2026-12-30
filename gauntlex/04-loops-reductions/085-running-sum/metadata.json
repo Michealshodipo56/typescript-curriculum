@@ -1,0 +1,15 @@
+{
+  "id": "G62",
+  "slug": "typescript-g62",
+  "title": "Running Sum",
+  "module": "04-loops-reductions",
+  "order": 85,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/085-running-sum/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

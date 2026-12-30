@@ -1,0 +1,15 @@
+{
+  "id": "G87",
+  "slug": "typescript-g87",
+  "title": "Chunk Labels",
+  "module": "04-loops-reductions",
+  "order": 112,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/112-chunk-labels/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

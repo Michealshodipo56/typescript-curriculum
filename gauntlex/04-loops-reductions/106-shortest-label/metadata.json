@@ -1,0 +1,15 @@
+{
+  "id": "G77",
+  "slug": "typescript-g77",
+  "title": "Shortest Label",
+  "module": "04-loops-reductions",
+  "order": 106,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/04-loops-reductions/106-shortest-label/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}
