@@ -1,0 +1,15 @@
+{
+  "id": "E02",
+  "slug": "typescript-e02",
+  "title": "Model Two Kinds of People",
+  "module": "05-interfaces-objects",
+  "order": 145,
+  "difficulty": "foundation",
+  "prerequisites": [],
+  "task_type": "typed-api",
+  "instruction_path": "gauntlex/05-interfaces-objects/145-model-two-kinds-of-people/README.md",
+  "entrypoint": "sources/typescript-exercises/src/exercises/2/index.ts",
+  "existing_check_path": "sources/typescript-exercises/src/exercises/2/test.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "typescript-exercises/typescript-exercises"
+}

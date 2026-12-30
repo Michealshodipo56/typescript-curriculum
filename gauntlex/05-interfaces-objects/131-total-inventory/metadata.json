@@ -1,0 +1,15 @@
+{
+  "id": "G132",
+  "slug": "typescript-g132",
+  "title": "Total Inventory",
+  "module": "05-interfaces-objects",
+  "order": 131,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/131-total-inventory/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

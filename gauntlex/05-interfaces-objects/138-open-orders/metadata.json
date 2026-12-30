@@ -1,0 +1,15 @@
+{
+  "id": "G59",
+  "slug": "typescript-g59",
+  "title": "Open Orders",
+  "module": "05-interfaces-objects",
+  "order": 138,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/138-open-orders/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

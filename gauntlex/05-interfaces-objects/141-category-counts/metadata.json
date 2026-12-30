@@ -1,0 +1,15 @@
+{
+  "id": "G159",
+  "slug": "typescript-g159",
+  "title": "Category Counts",
+  "module": "05-interfaces-objects",
+  "order": 141,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/141-category-counts/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

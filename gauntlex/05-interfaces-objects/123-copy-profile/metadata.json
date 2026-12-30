@@ -1,0 +1,15 @@
+{
+  "id": "G119",
+  "slug": "typescript-g119",
+  "title": "Copy Profile",
+  "module": "05-interfaces-objects",
+  "order": 123,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/123-copy-profile/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

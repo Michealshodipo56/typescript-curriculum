@@ -1,0 +1,15 @@
+{
+  "id": "G157",
+  "slug": "typescript-g157",
+  "title": "Receipt Lines",
+  "module": "05-interfaces-objects",
+  "order": 139,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/139-receipt-lines/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

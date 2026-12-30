@@ -1,0 +1,15 @@
+{
+  "id": "G160",
+  "slug": "typescript-g160",
+  "title": "Coordinate Compare",
+  "module": "05-interfaces-objects",
+  "order": 144,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/144-coordinate-compare/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

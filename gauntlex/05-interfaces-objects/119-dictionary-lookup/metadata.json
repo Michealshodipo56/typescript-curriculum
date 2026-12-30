@@ -1,0 +1,15 @@
+{
+  "id": "B5.4",
+  "slug": "typescript-b5-4",
+  "title": "Dictionary Lookup",
+  "module": "05-interfaces-objects",
+  "order": 119,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/05-interfaces-objects/119-dictionary-lookup/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage2/05_interfaces.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage2/05_interfaces.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

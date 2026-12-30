@@ -1,0 +1,15 @@
+{
+  "id": "G120",
+  "slug": "typescript-g120",
+  "title": "Activate Profile",
+  "module": "05-interfaces-objects",
+  "order": 124,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/124-activate-profile/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G127",
+  "slug": "typescript-g127",
+  "title": "Count Active",
+  "module": "05-interfaces-objects",
+  "order": 135,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/135-count-active/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

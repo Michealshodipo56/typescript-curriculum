@@ -1,0 +1,15 @@
+{
+  "id": "G133",
+  "slug": "typescript-g133",
+  "title": "Merge Preferences",
+  "module": "05-interfaces-objects",
+  "order": 132,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/05-interfaces-objects/132-merge-preferences/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}
