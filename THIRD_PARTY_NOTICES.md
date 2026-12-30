@@ -13,3 +13,5 @@ These MIT grants permit copying, modification, and redistribution subject to ret
 4GeeksAcademy/master-typescript-programming-exercises is attributed upstream to 4Geeks Academy, @alesanchezr, and other contributors. No repository-wide license was found at the recorded commit; its local LearnPack plugin is marked UNLICENSED. It is represented only by source links and inventory metadata. No permission to redistribute or modify that content is asserted.
 
 Source URLs, pinned commits, counts, and import decisions are recorded in SOURCE_MANIFEST.json.
+
+The `gauntlex/` learner briefs adapt the three MIT sources while retaining their original copyright and full license files. Each adapted brief links to the original source and license. The 170 Gauntlex original tasks are independently authored; their legacy external slots remain in the historical sequence and traceability ledger only.

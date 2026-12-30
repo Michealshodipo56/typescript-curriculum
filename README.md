@@ -1,4 +1,17 @@
-# TypeScript curriculum source collection
+# Gauntlex TypeScript curriculum
+
+**427 learner-facing challenges across 22 ordered modules**, from primitive values and runtime functions through advanced compile-time types.
+
+Start with the [Gauntlex learning path](gauntlex/README.md). Every challenge has a numbered directory, a distinct name, a Markdown description, explicit requirements, non-solution tips, concrete examples, and metadata. The canonical [curriculum catalog](curriculum/sequence.json) retains stable IDs and prerequisites for Gauntlex's course generator.
+
+- 257 adapted tasks retain their MIT source references and licenses.
+- 170 independently written practice tasks occupy the previous external-only slots. No source from the unlicensed collection was imported or adapted.
+- The source snapshots remain unchanged for attribution and review.
+- This is curriculum content only, not a platform deploy or verified grading release. Existing source check contracts are linked; automatic grading and isolated runnable starter packaging for the new briefs remain a separate integration step.
+
+## Historical source collection and review
+
+The following sections document the original source collection before the Gauntlex rewrite. The original order and links survive in [source-sequence.json](curriculum/source-sequence.json). The original [review](CURRICULUM.md) concerns the source collection, not the new learner tasks.
 
 Four upstream TypeScript learning repositories catalogued for curriculum review, with permitted source snapshots preserved. Source exercise files have **not** been merged, rewritten, or moved. The recommended learning order is now documented in [CURRICULUM.md](CURRICULUM.md). Each imported source retains its original internal paths, source files, tests, solutions, documentation, dotfiles, lockfiles, attribution, and license.
 
@@ -34,6 +47,6 @@ This collection is for inspection. Each upstream project keeps its own dependenc
 
 Start with [CURRICULUM.md](CURRICULUM.md): **427 ordered entries in 22 modules**, from primitive values to advanced type programming. This includes all 52 individual TypeScript Training tasks, 15 TypeScript Exercises, 190 Type Challenges and 170 external 4Geeks practice links. The 4Geeks source content remains outside this repository because redistribution permission was not established.
 
-The complete Markdown report records prerequisites, source contracts, inconsistencies, licensing and verification. [FILE_REVIEW.md](FILE_REVIEW.md) accounts for every one of the 2,288 source paths inspected, including the restricted source, and distinguishes text reading from generated-data and visual checks. [CURRICULUM_REVIEW.md](CURRICULUM_REVIEW.md) is the short review index. [sequence.json](curriculum/sequence.json) provides the same sequence for tooling.
+The complete Markdown report records prerequisites, source contracts, inconsistencies, licensing and verification. [FILE_REVIEW.md](FILE_REVIEW.md) accounts for every one of the 2,288 source paths inspected, including the restricted source, and distinguishes text reading from generated-data and visual checks. [CURRICULUM_REVIEW.md](CURRICULUM_REVIEW.md) is the short review index. [source-sequence.json](curriculum/source-sequence.json) provides the same sequence for tooling.
 
-Run `python3 scripts/verify_import.py` and `python3 scripts/verify_curriculum.py` to verify source preservation, exact task coverage, local links and prerequisite ordering. These checks do not execute or solve the learner exercises.
+Run `python3 scripts/verify_import.py` and `python3 scripts/verify_curriculum.py` to verify the preserved source review, exact original task coverage, local links and prerequisite ordering. These checks do not execute or solve the learner exercises.

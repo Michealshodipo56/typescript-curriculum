@@ -7,7 +7,7 @@ import json
 import re
 
 root = Path(__file__).resolve().parents[1]
-seq = json.loads((root / 'curriculum/sequence.json').read_text())
+seq = json.loads((root / 'curriculum/source-sequence.json').read_text())
 manifest = json.loads((root / 'SOURCE_MANIFEST.json').read_text())
 units = seq['units']
 ids = [u['id'] for u in units]
