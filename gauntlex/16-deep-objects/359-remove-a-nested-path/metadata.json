@@ -1,0 +1,15 @@
+{
+  "id": "C29785",
+  "slug": "typescript-c29785",
+  "title": "Remove a Nested Path",
+  "module": "16-deep-objects",
+  "order": 359,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/16-deep-objects/359-remove-a-nested-path/README.md",
+  "entrypoint": "sources/type-challenges/questions/29785-medium-deep-omit/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/29785-medium-deep-omit/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

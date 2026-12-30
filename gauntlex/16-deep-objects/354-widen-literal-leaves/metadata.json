@@ -1,0 +1,15 @@
+{
+  "id": "C16259",
+  "slug": "typescript-c16259",
+  "title": "Widen Literal Leaves",
+  "module": "16-deep-objects",
+  "order": 354,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/16-deep-objects/354-widen-literal-leaves/README.md",
+  "entrypoint": "sources/type-challenges/questions/16259-medium-to-primitive/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/16259-medium-to-primitive/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}
