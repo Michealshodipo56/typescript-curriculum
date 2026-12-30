@@ -1,0 +1,15 @@
+{
+  "id": "E13",
+  "slug": "typescript-e13",
+  "title": "Extend a Date Module",
+  "module": "09-utility-async",
+  "order": 228,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "typed-api",
+  "instruction_path": "gauntlex/09-utility-async/228-extend-a-date-module/README.md",
+  "entrypoint": "sources/typescript-exercises/src/exercises/13/module-augmentations/date-wizard/index.ts",
+  "existing_check_path": "sources/typescript-exercises/src/exercises/13/test.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "typescript-exercises/typescript-exercises"
+}

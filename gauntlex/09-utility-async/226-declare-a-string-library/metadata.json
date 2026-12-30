@@ -1,0 +1,15 @@
+{
+  "id": "E11",
+  "slug": "typescript-e11",
+  "title": "Declare a String Library",
+  "module": "09-utility-async",
+  "order": 226,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "typed-api",
+  "instruction_path": "gauntlex/09-utility-async/226-declare-a-string-library/README.md",
+  "entrypoint": "sources/typescript-exercises/src/exercises/11/declarations/str-utils/index.d.ts",
+  "existing_check_path": "sources/typescript-exercises/src/exercises/11/test.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "typescript-exercises/typescript-exercises"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "E12",
+  "slug": "typescript-e12",
+  "title": "Declare Generic Statistics",
+  "module": "09-utility-async",
+  "order": 227,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "typed-api",
+  "instruction_path": "gauntlex/09-utility-async/227-declare-generic-statistics/README.md",
+  "entrypoint": "sources/typescript-exercises/src/exercises/12/declarations/stats/index.d.ts",
+  "existing_check_path": "sources/typescript-exercises/src/exercises/12/test.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "typescript-exercises/typescript-exercises"
+}

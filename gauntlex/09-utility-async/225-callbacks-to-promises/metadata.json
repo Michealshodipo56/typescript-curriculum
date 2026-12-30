@@ -1,0 +1,17 @@
+{
+  "id": "E10",
+  "slug": "typescript-e10",
+  "title": "Callbacks to Promises",
+  "module": "09-utility-async",
+  "order": 225,
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "B12.3"
+  ],
+  "task_type": "typed-api",
+  "instruction_path": "gauntlex/09-utility-async/225-callbacks-to-promises/README.md",
+  "entrypoint": "sources/typescript-exercises/src/exercises/10/index.ts",
+  "existing_check_path": "sources/typescript-exercises/src/exercises/10/test.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "typescript-exercises/typescript-exercises"
+}

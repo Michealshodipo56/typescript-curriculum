@@ -1,0 +1,15 @@
+{
+  "id": "E09",
+  "slug": "typescript-e09",
+  "title": "One Generic API Response",
+  "module": "09-utility-async",
+  "order": 220,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "typed-api",
+  "instruction_path": "gauntlex/09-utility-async/220-one-generic-api-response/README.md",
+  "entrypoint": "sources/typescript-exercises/src/exercises/9/index.ts",
+  "existing_check_path": "sources/typescript-exercises/src/exercises/9/test.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "typescript-exercises/typescript-exercises"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "B12.4",
+  "slug": "typescript-b12-4",
+  "title": "Safe Profile Result",
+  "module": "09-utility-async",
+  "order": 224,
+  "difficulty": "training subtask",
+  "prerequisites": [
+    "B8.4"
+  ],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/09-utility-async/224-safe-profile-result/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage3/12_async.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage3/12_async.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}
