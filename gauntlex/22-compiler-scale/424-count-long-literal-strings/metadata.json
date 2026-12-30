@@ -1,0 +1,17 @@
+{
+  "id": "C651",
+  "slug": "typescript-c651",
+  "title": "Count Long Literal Strings",
+  "module": "22-compiler-scale",
+  "order": 424,
+  "difficulty": "hard",
+  "prerequisites": [
+    "C298"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/22-compiler-scale/424-count-long-literal-strings/README.md",
+  "entrypoint": "sources/type-challenges/questions/00651-hard-length-of-string-2/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00651-hard-length-of-string-2/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

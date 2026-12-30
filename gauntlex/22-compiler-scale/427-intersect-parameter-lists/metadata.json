@@ -1,0 +1,17 @@
+{
+  "id": "C31997",
+  "slug": "typescript-c31997",
+  "title": "Intersect Parameter Lists",
+  "module": "22-compiler-scale",
+  "order": 427,
+  "difficulty": "extreme",
+  "prerequisites": [
+    "C4471"
+  ],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/22-compiler-scale/427-intersect-parameter-lists/README.md",
+  "entrypoint": "sources/type-challenges/questions/31997-extreme-parameter-intersection/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/31997-extreme-parameter-intersection/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}
