@@ -1,0 +1,15 @@
+{
+  "id": "G33",
+  "slug": "typescript-g33",
+  "title": "Rent Split",
+  "module": "01-foundations",
+  "order": 17,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/017-rent-split/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

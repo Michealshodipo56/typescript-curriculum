@@ -1,0 +1,15 @@
+{
+  "id": "G35",
+  "slug": "typescript-g35",
+  "title": "File Extension",
+  "module": "01-foundations",
+  "order": 19,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/019-file-extension/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

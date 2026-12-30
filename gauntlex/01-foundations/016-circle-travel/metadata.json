@@ -1,0 +1,15 @@
+{
+  "id": "G31",
+  "slug": "typescript-g31",
+  "title": "Circle Travel",
+  "module": "01-foundations",
+  "order": 16,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/016-circle-travel/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

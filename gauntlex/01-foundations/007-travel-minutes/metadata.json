@@ -1,0 +1,15 @@
+{
+  "id": "G7",
+  "slug": "typescript-g7",
+  "title": "Travel Minutes",
+  "module": "01-foundations",
+  "order": 7,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/007-travel-minutes/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G28",
+  "slug": "typescript-g28",
+  "title": "Storage Capacity",
+  "module": "01-foundations",
+  "order": 11,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/011-storage-capacity/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G29",
+  "slug": "typescript-g29",
+  "title": "Shipping Volume",
+  "module": "01-foundations",
+  "order": 14,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/014-shipping-volume/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

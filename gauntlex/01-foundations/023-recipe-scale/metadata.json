@@ -1,0 +1,15 @@
+{
+  "id": "G23",
+  "slug": "typescript-g23",
+  "title": "Recipe Scale",
+  "module": "01-foundations",
+  "order": 23,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/023-recipe-scale/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

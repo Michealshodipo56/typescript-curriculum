@@ -1,0 +1,15 @@
+{
+  "id": "G34",
+  "slug": "typescript-g34",
+  "title": "Receipt Code",
+  "module": "01-foundations",
+  "order": 18,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/018-receipt-code/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

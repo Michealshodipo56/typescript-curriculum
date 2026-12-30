@@ -1,0 +1,15 @@
+{
+  "id": "B1.2",
+  "slug": "typescript-b1-2",
+  "title": "Birth Year",
+  "module": "01-foundations",
+  "order": 2,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/01-foundations/002-birth-year/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage1/01_basics.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage1/01_basics.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

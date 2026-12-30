@@ -1,0 +1,15 @@
+{
+  "id": "G25",
+  "slug": "typescript-g25",
+  "title": "Ticket Cost",
+  "module": "01-foundations",
+  "order": 10,
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "task_type": "function",
+  "instruction_path": "gauntlex/01-foundations/010-ticket-cost/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}
