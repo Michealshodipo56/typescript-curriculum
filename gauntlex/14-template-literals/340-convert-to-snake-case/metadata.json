@@ -1,0 +1,15 @@
+{
+  "id": "C19458",
+  "slug": "typescript-c19458",
+  "title": "Convert to Snake Case",
+  "module": "14-template-literals",
+  "order": 340,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/14-template-literals/340-convert-to-snake-case/README.md",
+  "entrypoint": "sources/type-challenges/questions/19458-hard-snakecase/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/19458-hard-snakecase/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

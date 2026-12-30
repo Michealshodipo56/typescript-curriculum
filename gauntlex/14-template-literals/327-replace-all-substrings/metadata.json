@@ -1,0 +1,15 @@
+{
+  "id": "C119",
+  "slug": "typescript-c119",
+  "title": "Replace All Substrings",
+  "module": "14-template-literals",
+  "order": 327,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/14-template-literals/327-replace-all-substrings/README.md",
+  "entrypoint": "sources/type-challenges/questions/00119-medium-replaceall/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00119-medium-replaceall/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C35991",
+  "slug": "typescript-c35991",
+  "title": "Uppercase Literal Text",
+  "module": "14-template-literals",
+  "order": 321,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/14-template-literals/321-uppercase-literal-text/README.md",
+  "entrypoint": "sources/type-challenges/questions/35991-medium-myuppercase/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/35991-medium-myuppercase/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

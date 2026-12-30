@@ -1,0 +1,15 @@
+{
+  "id": "C612",
+  "slug": "typescript-c612",
+  "title": "Convert to Kebab Case",
+  "module": "14-template-literals",
+  "order": 338,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/14-template-literals/338-convert-to-kebab-case/README.md",
+  "entrypoint": "sources/type-challenges/questions/00612-medium-kebabcase/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00612-medium-kebabcase/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

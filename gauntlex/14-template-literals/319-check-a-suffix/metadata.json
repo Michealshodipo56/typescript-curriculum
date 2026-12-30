@@ -1,0 +1,15 @@
+{
+  "id": "C2693",
+  "slug": "typescript-c2693",
+  "title": "Check a Suffix",
+  "module": "14-template-literals",
+  "order": 319,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/14-template-literals/319-check-a-suffix/README.md",
+  "entrypoint": "sources/type-challenges/questions/02693-medium-endswith/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/02693-medium-endswith/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

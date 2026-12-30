@@ -1,0 +1,15 @@
+{
+  "id": "C110",
+  "slug": "typescript-c110",
+  "title": "Capitalize Initial",
+  "module": "14-template-literals",
+  "order": 320,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/14-template-literals/320-capitalize-initial/README.md",
+  "entrypoint": "sources/type-challenges/questions/00110-medium-capitalize/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00110-medium-capitalize/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

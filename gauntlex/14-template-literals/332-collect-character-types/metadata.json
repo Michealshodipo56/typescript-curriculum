@@ -1,0 +1,15 @@
+{
+  "id": "C531",
+  "slug": "typescript-c531",
+  "title": "Collect Character Types",
+  "module": "14-template-literals",
+  "order": 332,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/14-template-literals/332-collect-character-types/README.md",
+  "entrypoint": "sources/type-challenges/questions/00531-medium-string-to-union/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00531-medium-string-to-union/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}
