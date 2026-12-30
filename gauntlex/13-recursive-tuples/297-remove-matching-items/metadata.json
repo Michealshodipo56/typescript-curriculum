@@ -1,0 +1,15 @@
+{
+  "id": "C5117",
+  "slug": "typescript-c5117",
+  "title": "Remove Matching Items",
+  "module": "13-recursive-tuples",
+  "order": 297,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/13-recursive-tuples/297-remove-matching-items/README.md",
+  "entrypoint": "sources/type-challenges/questions/05117-medium-without/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/05117-medium-without/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

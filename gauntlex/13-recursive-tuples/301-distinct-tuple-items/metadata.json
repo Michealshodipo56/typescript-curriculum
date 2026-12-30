@@ -1,0 +1,15 @@
+{
+  "id": "C5360",
+  "slug": "typescript-c5360",
+  "title": "Distinct Tuple Items",
+  "module": "13-recursive-tuples",
+  "order": 301,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/13-recursive-tuples/301-distinct-tuple-items/README.md",
+  "entrypoint": "sources/type-challenges/questions/05360-medium-unique/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/05360-medium-unique/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C3192",
+  "slug": "typescript-c3192",
+  "title": "Reverse a Tuple",
+  "module": "13-recursive-tuples",
+  "order": 293,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/13-recursive-tuples/293-reverse-a-tuple/README.md",
+  "entrypoint": "sources/type-challenges/questions/03192-medium-reverse/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/03192-medium-reverse/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

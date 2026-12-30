@@ -1,0 +1,15 @@
+{
+  "id": "C15",
+  "slug": "typescript-c15",
+  "title": "Last Tuple Position",
+  "module": "13-recursive-tuples",
+  "order": 290,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/13-recursive-tuples/290-last-tuple-position/README.md",
+  "entrypoint": "sources/type-challenges/questions/00015-medium-last/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00015-medium-last/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

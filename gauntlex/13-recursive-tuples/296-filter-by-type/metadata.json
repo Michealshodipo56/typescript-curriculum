@@ -1,0 +1,15 @@
+{
+  "id": "C399",
+  "slug": "typescript-c399",
+  "title": "Filter by Type",
+  "module": "13-recursive-tuples",
+  "order": 296,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/13-recursive-tuples/296-filter-by-type/README.md",
+  "entrypoint": "sources/type-challenges/questions/00399-hard-tuple-filter/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/00399-hard-tuple-filter/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C25270",
+  "slug": "typescript-c25270",
+  "title": "Transpose a Matrix",
+  "module": "13-recursive-tuples",
+  "order": 313,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/13-recursive-tuples/313-transpose-a-matrix/README.md",
+  "entrypoint": "sources/type-challenges/questions/25270-medium-transpose/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/25270-medium-transpose/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}
