@@ -1,0 +1,15 @@
+{
+  "id": "B6.1",
+  "slug": "typescript-b6-1",
+  "title": "Encapsulated Counter",
+  "module": "08-classes-generics",
+  "order": 200,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/08-classes-generics/200-encapsulated-counter/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage2/06_classes.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage2/06_classes.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

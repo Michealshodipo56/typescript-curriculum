@@ -1,0 +1,15 @@
+{
+  "id": "B6.3",
+  "slug": "typescript-b6-3",
+  "title": "Circle Contract",
+  "module": "08-classes-generics",
+  "order": 202,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/08-classes-generics/202-circle-contract/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage2/06_classes.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage2/06_classes.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

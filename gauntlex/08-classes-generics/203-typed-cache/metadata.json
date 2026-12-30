@@ -1,0 +1,15 @@
+{
+  "id": "G161",
+  "slug": "typescript-g161",
+  "title": "Typed Cache",
+  "module": "08-classes-generics",
+  "order": 203,
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "task_type": "class",
+  "instruction_path": "gauntlex/08-classes-generics/203-typed-cache/README.md",
+  "entrypoint": null,
+  "existing_check_path": null,
+  "status": "documentation-ready; platform grading not verified",
+  "source": "Gauntlex original"
+}

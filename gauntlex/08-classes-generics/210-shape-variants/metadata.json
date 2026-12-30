@@ -1,0 +1,15 @@
+{
+  "id": "B8.1",
+  "slug": "typescript-b8-1",
+  "title": "Shape Variants",
+  "module": "08-classes-generics",
+  "order": 210,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/08-classes-generics/210-shape-variants/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage2/08_discriminated_unions.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage2/08_discriminated_unions.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}

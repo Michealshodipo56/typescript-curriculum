@@ -1,0 +1,15 @@
+{
+  "id": "B7.1",
+  "slug": "typescript-b7-1",
+  "title": "Preserve the Input Type",
+  "module": "08-classes-generics",
+  "order": 205,
+  "difficulty": "training subtask",
+  "prerequisites": [],
+  "task_type": "type-and-runtime",
+  "instruction_path": "gauntlex/08-classes-generics/205-preserve-the-input-type/README.md",
+  "entrypoint": "sources/typescript-training/exercises/stage2/07_generics.ts",
+  "existing_check_path": "sources/typescript-training/exercises/stage2/07_generics.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "birsi/typescript-training"
+}
