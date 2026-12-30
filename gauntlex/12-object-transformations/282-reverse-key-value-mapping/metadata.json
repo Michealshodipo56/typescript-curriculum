@@ -1,0 +1,15 @@
+{
+  "id": "C4179",
+  "slug": "typescript-c4179",
+  "title": "Reverse Key-Value Mapping",
+  "module": "12-object-transformations",
+  "order": 282,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/12-object-transformations/282-reverse-key-value-mapping/README.md",
+  "entrypoint": "sources/type-challenges/questions/04179-medium-flip/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/04179-medium-flip/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

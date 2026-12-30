@@ -1,0 +1,15 @@
+{
+  "id": "C5821",
+  "slug": "typescript-c5821",
+  "title": "Transform Field Values",
+  "module": "12-object-transformations",
+  "order": 271,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/12-object-transformations/271-transform-field-values/README.md",
+  "entrypoint": "sources/type-challenges/questions/05821-medium-maptypes/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/05821-medium-maptypes/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

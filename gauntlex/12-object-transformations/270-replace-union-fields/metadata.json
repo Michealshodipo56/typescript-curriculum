@@ -1,0 +1,15 @@
+{
+  "id": "C1130",
+  "slug": "typescript-c1130",
+  "title": "Replace Union Fields",
+  "module": "12-object-transformations",
+  "order": 270,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/12-object-transformations/270-replace-union-fields/README.md",
+  "entrypoint": "sources/type-challenges/questions/01130-medium-replacekeys/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/01130-medium-replacekeys/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

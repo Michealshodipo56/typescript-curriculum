@@ -1,0 +1,15 @@
+{
+  "id": "C28333",
+  "slug": "typescript-c28333",
+  "title": "Public Object Fields",
+  "module": "12-object-transformations",
+  "order": 283,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/12-object-transformations/283-public-object-fields/README.md",
+  "entrypoint": "sources/type-challenges/questions/28333-medium-public-type/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/28333-medium-public-type/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

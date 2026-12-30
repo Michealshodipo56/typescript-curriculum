@@ -1,0 +1,15 @@
+{
+  "id": "C5181",
+  "slug": "typescript-c5181",
+  "title": "Find Writable Keys",
+  "module": "12-object-transformations",
+  "order": 279,
+  "difficulty": "hard",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/12-object-transformations/279-find-writable-keys/README.md",
+  "entrypoint": "sources/type-challenges/questions/05181-hard-mutable-keys/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/05181-hard-mutable-keys/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}

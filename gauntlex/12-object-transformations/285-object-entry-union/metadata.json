@@ -1,0 +1,15 @@
+{
+  "id": "C2946",
+  "slug": "typescript-c2946",
+  "title": "Object Entry Union",
+  "module": "12-object-transformations",
+  "order": 285,
+  "difficulty": "medium",
+  "prerequisites": [],
+  "task_type": "type-challenge",
+  "instruction_path": "gauntlex/12-object-transformations/285-object-entry-union/README.md",
+  "entrypoint": "sources/type-challenges/questions/02946-medium-objectentries/template.ts",
+  "existing_check_path": "sources/type-challenges/questions/02946-medium-objectentries/test-cases.ts",
+  "status": "documentation-ready; platform grading not verified",
+  "source": "type-challenges/type-challenges"
+}
